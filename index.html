@@ -6,6 +6,8 @@
   <title>ACNi — Brand Kit, Websites, Realty, Fitness &amp; Digital Store</title>
   <meta name="description" content="ACNi Chennai — 4-in-1 Brand Kit, Business Websites, ACNi Landmark Realty (Code 2 Concrete), ACNi Fitness, and Digital Store." />
   <meta name="theme-color" content="#04110D" />
+  <link rel="icon" type="image/png" href="./assets/logo-realty-badge.png" />
+  <link rel="apple-touch-icon" href="./assets/logo-realty-badge.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
@@ -17,7 +19,8 @@
   <!-- Header (strictly neutral text ACNi until group mark is provided) -->
   <header class="site-header" id="top">
     <div class="container header-inner">
-      <a class="brand-mark" href="#top" aria-label="ACNi">
+      <a class="brand-mark" href="#top" aria-label="ACNi — Home">
+        <img class="brand-emblem" src="./assets/logo-realty-badge.png" alt="" aria-hidden="true" />
         <span class="brand-wordmark">ACNi</span>
       </a>
 
@@ -31,6 +34,8 @@
         <a href="#fitness">Fitness</a>
         <span class="nav-sep" aria-hidden="true">·</span>
         <a href="#store" data-i18n="navStore">டிஜிட்டல் ஸ்டோர்</a>
+        <span class="nav-sep" aria-hidden="true">·</span>
+        <a href="#partners" class="nav-partners-link" data-i18n="navPartnersShort">கூட்டாளிகள்</a>
       </nav>
 
       <div class="header-actions">
@@ -74,6 +79,7 @@
           <a href="#realty">Realty</a>
           <a href="#fitness">Fitness</a>
           <a href="#store" data-i18n="navStore">டிஜிட்டல் ஸ்டோர்</a>
+          <a href="#partners" data-i18n="navPartners">நம்பகமான கூட்டாளிகள்</a>
         </nav>
         <div class="mobile-menu-footer">
           <div class="lang-toggle lang-toggle-mobile" role="group" aria-label="Language switch">
@@ -89,6 +95,7 @@
   </header>
 
   <main id="main">
+    <div id="main-view">
     <!-- 1. IMMERSIVE CINEMATIC HERO -->
     <section class="section hero-section" aria-labelledby="hero-title">
       <div class="hero-backdrop" aria-hidden="true">
@@ -663,6 +670,71 @@
         </div>
       </div>
     </section>
+    </div>
+
+    <!-- DEDICATED HASH VIEW: ACNi Trusted Partner Network (#partners) -->
+    <section class="section partners-view" id="partners-view" aria-labelledby="partners-title" hidden>
+      <div class="ambient ambient-gold" aria-hidden="true"></div>
+      <div class="container">
+        <a class="back-link" href="#top" data-i18n="backHome">← ACNi-க்குத் திரும்பவும்</a>
+
+        <div class="section-head partners-head">
+          <p class="eyebrow eyebrow-gold"><span class="brand-exact">ACNi</span> · Trusted Partner Network</p>
+          <h1 id="partners-title" class="section-title" data-i18n="partnersTitle">நம்பகமான கூட்டாளர் நெட்வொர்க்</h1>
+          <p class="section-lead" data-i18n="partnersLead">ACNi ஒருங்கிணைக்கும் வெளிப்புற கூட்டாளர் சேவைகள். விசாரணைகள் நேரடியாக ACNi WhatsApp மூலம் கையாளப்படும்.</p>
+        </div>
+
+        <div class="partners-grid">
+          <!-- Partner 1: elite Space Concepts (text name only — no unauthorized logo) -->
+          <article class="partner-card partner-card-elite">
+            <div class="partner-mark partner-mark-text">
+              <span class="partner-wordmark">elite Space Concepts</span>
+            </div>
+            <div class="partner-body">
+              <p class="partner-service" data-i18n="eliteService">கட்டிடக்கலை · கட்டுமானம் · இன்டீரியர்ஸ்</p>
+              <h2 class="partner-name">elite Space Concepts</h2>
+              <p class="partner-scope" data-i18n="eliteScope">வீட்டுக் கட்டிடக்கலை, சொகுசு இன்டீரியர்ஸ் மற்றும் கூட்டு முயற்சி (JV) மேம்பாடு.</p>
+              <div class="partner-action">
+                <a
+                  class="btn btn-gold"
+                  data-wa="partnerElite"
+                  data-partner-ref="ACNI-WEB-ELITE"
+                  href="https://wa.me/918610080715"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="eliteCta"
+                >மேற்கோள் / JV விசாரணை</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Partner 2: SUNNY HYDERABADI BIRYANI HOUSE -->
+          <article class="partner-card partner-card-sunny">
+            <div class="partner-mark partner-mark-logo">
+              <img src="./assets/partner-sunny.jpg" alt="SUNNY HYDERABADI BIRYANI HOUSE logo" loading="lazy" />
+            </div>
+            <div class="partner-body">
+              <p class="partner-service" data-i18n="sunnyService">கார்ப்பரேட் நிகழ்வுகள் &amp; மொத்த ஆர்டர்கள்</p>
+              <h2 class="partner-name">SUNNY HYDERABADI BIRYANI HOUSE</h2>
+              <p class="partner-scope" data-i18n="sunnyScope">ஹைதராபாத் தம் பிரியாணி, கோங்குரா சிறப்பு உணவுகள் மற்றும் மொத்த நிகழ்வு கேட்டரிங்.</p>
+              <div class="partner-action">
+                <a
+                  class="btn btn-gold"
+                  data-wa="partnerSunny"
+                  data-partner-ref="ACNI-WEB-SUNNY"
+                  href="https://wa.me/918610080715"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="sunnyCta"
+                >Corporate / Bulk Order விசாரணை</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="partner-transparency" data-i18n="partnerDisclosure">கூட்டாளர் சேவைகள் அந்தந்த நிறுவனங்களால் வழங்கப்படுகின்றன. ACNi விசாரணைகளை ஒருங்கிணைக்கிறது; பரிந்துரைக் கட்டணம் பெறலாம்.</p>
+      </div>
+    </section>
   </main>
 
   <!-- FOOTER -->
@@ -671,6 +743,8 @@
       <div class="footer-brand-row">
         <div class="footer-brand">ACNi</div>
         <div class="footer-store-links">
+          <a href="#partners" data-i18n="navPartners">நம்பகமான கூட்டாளிகள்</a>
+          <span aria-hidden="true">·</span>
           <a href="https://acni.gumroad.com/" target="_blank" rel="noopener noreferrer">Gumroad</a>
           <span aria-hidden="true">·</span>
           <a href="https://topmate.io/acni/" target="_blank" rel="noopener noreferrer">Topmate</a>
@@ -685,13 +759,37 @@
         ACNi Motion Studio <span aria-hidden="true">·</span> ACNi Landmark Realty <span aria-hidden="true">|</span> Code 2 Concrete <span aria-hidden="true">·</span> ACNi Fitness
       </p>
 
-      <p class="footer-contact">
-        <a id="footer-phone" href="tel:+918610080715">+91 86100 80715</a>
-        <span aria-hidden="true">·</span>
-        <a id="footer-insta" href="https://www.instagram.com/acni_realty/" target="_blank" rel="noopener noreferrer">@acni_realty</a>
-        <span aria-hidden="true">·</span>
-        <a id="footer-email" href="mailto:ACNi.realestate@gmail.com">ACNi.realestate@gmail.com</a>
-      </p>
+      <div class="footer-contact-row">
+        <p class="footer-contact">
+          <a id="footer-phone" href="tel:+918610080715">+91 86100 80715</a>
+          <span aria-hidden="true">·</span>
+          <a id="footer-email" href="mailto:ACNi.realestate@gmail.com">ACNi.realestate@gmail.com</a>
+        </p>
+
+        <div class="footer-socials" aria-label="ACNi social profiles">
+          <a class="social-link" id="footer-insta" href="https://www.instagram.com/acni_realty/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @acni_realty">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+              <circle cx="12" cy="12" r="4"></circle>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+            <span>@acni_realty</span>
+          </a>
+          <a class="social-link" id="footer-fb" href="https://www.facebook.com/999404049917376" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+            </svg>
+            <span>Facebook</span>
+          </a>
+          <a class="social-link" id="footer-yt" href="https://www.youtube.com/channel/UC30-HNpQrh5-7d4p0JCo-Fg" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+              <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="currentColor"></polygon>
+            </svg>
+            <span>YouTube</span>
+          </a>
+        </div>
+      </div>
     </div>
   </footer>
 

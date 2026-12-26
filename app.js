@@ -12,6 +12,18 @@
       skipLink: "முக்கிய பகுதிக்குச் செல்லவும்",
       navServices: "சேவைகள்",
       navStore: "டிஜிட்டல் ஸ்டோர்",
+      navPartners: "நம்பகமான கூட்டாளிகள்",
+      navPartnersShort: "கூட்டாளிகள்",
+      backHome: "← ACNi-க்குத் திரும்பவும்",
+      partnersTitle: "நம்பகமான கூட்டாளர் நெட்வொர்க்",
+      partnersLead: "ACNi ஒருங்கிணைக்கும் வெளிப்புற கூட்டாளர் சேவைகள். விசாரணைகள் நேரடியாக ACNi WhatsApp மூலம் கையாளப்படும்.",
+      eliteService: "கட்டிடக்கலை · கட்டுமானம் · இன்டீரியர்ஸ்",
+      eliteScope: "வீட்டுக் கட்டிடக்கலை, சொகுசு இன்டீரியர்ஸ் மற்றும் கூட்டு முயற்சி (JV) மேம்பாடு.",
+      eliteCta: "மேற்கோள் / JV விசாரணை",
+      sunnyService: "கார்ப்பரேட் நிகழ்வுகள் & மொத்த ஆர்டர்கள்",
+      sunnyScope: "ஹைதராபாத் தம் பிரியாணி, கோங்குரா சிறப்பு உணவுகள் மற்றும் மொத்த நிகழ்வு கேட்டரிங்.",
+      sunnyCta: "Corporate / Bulk Order விசாரணை",
+      partnerDisclosure: "கூட்டாளர் சேவைகள் அந்தந்த நிறுவனங்களால் வழங்கப்படுகின்றன. ACNi விசாரணைகளை ஒருங்கிணைக்கிறது; பரிந்துரைக் கட்டணம் பெறலாம்.",
       heroTitle: "ஒரே அடையாளம். வளர நான்கு வழிகள்.",
       heroSub: "Brand kit, website, digital realty showcase, மற்றும் உங்களுக்கான fitness வழிகாட்டுதல் — எல்லாம் ஒரே இடத்தில்.",
       heroCtaWa: "WhatsApp-ல் பேசுங்கள்",
@@ -72,6 +84,18 @@
       skipLink: "Skip to main content",
       navServices: "Services",
       navStore: "Digital Store",
+      navPartners: "Trusted Partners",
+      navPartnersShort: "Partners",
+      backHome: "← Back to ACNi",
+      partnersTitle: "Trusted Partner Network",
+      partnersLead: "External partner businesses coordinated through ACNi. Enquiries are routed directly through ACNi WhatsApp.",
+      eliteService: "Architecture · Builders · Interiors",
+      eliteScope: "Turnkey residential architecture, luxury interiors and joint venture development.",
+      eliteCta: "Request Quote / JV Enquiry",
+      sunnyService: "Corporate Events & Bulk Orders Undertaken",
+      sunnyScope: "Hyderabadi Dum Biryani, Gongura Specials and bulk event catering.",
+      sunnyCta: "Enquire for Corporate / Bulk Order",
+      partnerDisclosure: "Partner services are delivered by the respective businesses. ACNi coordinates enquiries and may receive a referral fee.",
       heroTitle: "One brand. Four ways to grow.",
       heroSub: "Brand kits, mobile-first websites, digital realty showcases and personalized fitness guidance — all in one place.",
       heroCtaWa: "Chat on WhatsApp",
@@ -194,7 +218,11 @@
     var baseMsg = (cfg.messages && cfg.messages[messageKey]) ||
       (cfg.messages && cfg.messages.general) ||
       "Hi ACNi, I would like to know about your services.";
-    var fullMsg = state.refCode ? baseMsg + "\nRef: " + state.refCode : baseMsg;
+    var isPartnerMsg = messageKey === "partnerElite" || messageKey === "partnerSunny";
+    var fullMsg = baseMsg;
+    if (state.refCode) {
+      fullMsg = baseMsg + (isPartnerMsg ? "\nSource Ref: " : "\nRef: ") + state.refCode;
+    }
     return "https://wa.me/" + phone + "?text=" + encodeURIComponent(fullMsg);
   }
 
@@ -272,6 +300,17 @@
         posterImg.alt = titleText;
         posterImg.loading = "lazy";
         btn.appendChild(posterImg);
+      } else if (item.posterFrameTime && item.src) {
+        var frameVid = document.createElement("video");
+        frameVid.src = item.src + "#t=" + item.posterFrameTime;
+        frameVid.preload = "metadata";
+        frameVid.muted = true;
+        frameVid.playsInline = true;
+        frameVid.setAttribute("muted", "");
+        frameVid.setAttribute("playsinline", "");
+        frameVid.setAttribute("aria-hidden", "true");
+        frameVid.className = "kit-video-contain";
+        btn.appendChild(frameVid);
       } else {
         var cover = createEl("div", "kit-editorial-cover kit-cover-" + (item.posterVariant || "gold"));
         cover.appendChild(createEl("span", "kit-cover-kicker", "4-in-1 BRAND KIT"));
@@ -282,6 +321,10 @@
 
       var badge = createEl("span", "badge badge-gold kit-badge-pos", "SAMPLE");
       btn.appendChild(badge);
+
+      if (item.duration) {
+        btn.appendChild(createEl("span", "kit-duration-badge", item.duration));
+      }
 
       var scrim = createEl("div", "kit-scrim");
       var ring = createEl("span", "play-ring");
@@ -533,9 +576,16 @@
       phone.href = cfg.phoneHref || "tel:+918610080715";
     }
     var insta = document.getElementById("footer-insta");
-    if (insta) {
-      insta.textContent = cfg.instagramHandle || "@acni_realty";
-      insta.href = cfg.instagramUrl || "https://www.instagram.com/acni_realty/";
+    if (insta && cfg.socials && cfg.socials.instagram) {
+      insta.href = cfg.socials.instagram;
+    }
+    var fb = document.getElementById("footer-fb");
+    if (fb && cfg.socials && cfg.socials.facebook) {
+      fb.href = cfg.socials.facebook;
+    }
+    var yt = document.getElementById("footer-yt");
+    if (yt && cfg.socials && cfg.socials.youtube) {
+      yt.href = cfg.socials.youtube;
     }
     var email = document.getElementById("footer-email");
     if (email) {
@@ -676,6 +726,38 @@
     targets.forEach(function (el) { observer.observe(el); });
   }
 
+  function syncHashView() {
+    var mainView = document.getElementById("main-view");
+    var partnersView = document.getElementById("partners-view");
+    if (!mainView || !partnersView) return;
+
+    var hash = window.location.hash || "";
+    var isPartners = hash === "#partners";
+    mainView.hidden = isPartners;
+    partnersView.hidden = !isPartners;
+
+    var partnerLinks = document.querySelectorAll('a[href="#partners"]');
+    partnerLinks.forEach(function (link) {
+      link.setAttribute("aria-current", isPartners ? "page" : "false");
+    });
+
+    if (isPartners) {
+      window.scrollTo({ top: 0, behavior: "auto" });
+    } else if (hash && hash !== "#top") {
+      var target = document.querySelector(hash);
+      if (target) {
+        window.requestAnimationFrame(function () {
+          target.scrollIntoView({ behavior: "auto" });
+        });
+      }
+    }
+  }
+
+  function setupHashRouting() {
+    window.addEventListener("hashchange", syncHashView);
+    syncHashView();
+  }
+
   function init() {
     var savedLang = safeStorageGet(LANG_STORAGE_KEY);
     if (savedLang === "en" || savedLang === "ta") state.lang = savedLang;
@@ -692,6 +774,7 @@
     applyLanguage(state.lang);
     updateWhatsAppLinks();
     setupReveal();
+    setupHashRouting();
   }
 
   if (document.readyState === "loading") {

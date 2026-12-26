@@ -168,8 +168,24 @@ ul, ol {
 .brand-mark {
   display: inline-flex;
   align-items: center;
+  gap: 8px;
   min-height: 44px;
   flex-shrink: 0;
+}
+
+.brand-emblem {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+@media (min-width: 768px) {
+  .brand-emblem {
+    width: 34px;
+    height: 34px;
+  }
 }
 
 .brand-wordmark {
@@ -388,7 +404,7 @@ ul, ol {
   display: none;
 }
 
-@media (min-width: 1024px) {
+@media (min-width: 1120px) {
   .desktop-nav {
     display: flex;
   }
@@ -1137,6 +1153,28 @@ html[lang="ta"] .hero-title {
   object-fit: cover;
 }
 
+.kit-media-btn video.kit-video-contain {
+  object-fit: contain;
+  background: #060606;
+}
+
+.kit-duration-badge {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  z-index: 3;
+  padding: 4px 9px;
+  border-radius: 6px;
+  background: rgba(4, 17, 13, 0.86);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: var(--text);
+  font-family: var(--font-heading);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+}
+
 .kit-editorial-cover {
   width: 100%;
   height: 100%;
@@ -1873,6 +1911,182 @@ html[lang="ta"] .hero-title {
 .footer-contact a:hover {
   color: var(--gold-bright);
   border-bottom-color: var(--gold);
+}
+
+.footer-contact-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 24px;
+}
+
+.footer-socials {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+}
+
+.social-link {
+  min-height: 44px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: rgba(11, 31, 25, 0.55);
+  color: var(--muted);
+  font-size: 0.86rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  transition: color 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+}
+
+.social-link:hover {
+  color: var(--gold-bright);
+  border-color: var(--gold-border);
+  background: rgba(212, 175, 55, 0.1);
+}
+
+/* TRUSTED PARTNERS DEDICATED HASH VIEW (#partners) */
+.partners-view {
+  min-height: calc(100vh - var(--header-h));
+  padding-block: clamp(2.5rem, 6vw, 4.75rem);
+  background: radial-gradient(circle at 80% 10%, rgba(212, 175, 55, 0.1) 0%, transparent 50%),
+              linear-gradient(180deg, #051123 0%, #04110d 100%);
+}
+
+.partners-view[hidden],
+#main-view[hidden] {
+  display: none;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-bottom: 18px;
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--gold-bright);
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.partners-head {
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+}
+
+.partners-grid {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 820px) {
+  .partners-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.partner-card {
+  background: var(--surface-glass);
+  border: 1px solid var(--border-bright);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.partner-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--gold-border);
+  box-shadow: 0 22px 54px rgba(0, 0, 0, 0.44);
+}
+
+.partner-mark {
+  height: 210px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid var(--border);
+}
+
+.partner-mark-text {
+  background: radial-gradient(circle at 50% 35%, rgba(212, 175, 55, 0.14) 0%, transparent 65%),
+              linear-gradient(135deg, #07131a 0%, #0a1b16 100%);
+}
+
+.partner-wordmark {
+  font-family: var(--font-heading);
+  font-size: clamp(1.55rem, 2.6vw, 2.15rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--gold-bright);
+  text-align: center;
+}
+
+.partner-mark-logo {
+  background: #050504;
+}
+
+.partner-mark-logo img {
+  max-height: 100%;
+  max-width: 100%;
+  width: auto;
+  height: 100%;
+  object-fit: contain;
+}
+
+.partner-body {
+  padding: clamp(22px, 3vw, 30px);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.partner-service {
+  font-family: var(--font-heading);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold-bright);
+}
+
+.partner-name {
+  font-family: var(--font-heading);
+  font-size: 1.38rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--text);
+}
+
+.partner-scope {
+  font-size: 0.98rem;
+  color: var(--muted);
+  line-height: 1.68;
+}
+
+.partner-action {
+  margin-top: auto;
+  padding-top: 10px;
+}
+
+.partner-transparency {
+  margin-top: 26px;
+  font-size: 0.9rem;
+  color: var(--muted);
+  line-height: 1.7;
+  padding-left: 14px;
+  border-left: 2px solid var(--gold-border);
+  max-width: 72ch;
 }
 
 /* Sticky Mobile WhatsApp CTA */

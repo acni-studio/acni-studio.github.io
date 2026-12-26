@@ -18,6 +18,13 @@ window.ACNI_CONFIG = {
     topmateUrl: "https://topmate.io/acni/"
   },
 
+  // Verified connected social profiles
+  socials: {
+    instagram: "https://www.instagram.com/acni_realty/",
+    facebook: "https://www.facebook.com/999404049917376",
+    youtube: "https://www.youtube.com/channel/UC30-HNpQrh5-7d4p0JCo-Fg"
+  },
+
   defaultLang: "ta",
 
   // Feature flags (flip to true after founder approval)
@@ -42,7 +49,9 @@ window.ACNI_CONFIG = {
     brandKit: "Hi ACNi, I want the ₹599 Brand Kit.",
     website: "Hi ACNi, I need a business website.",
     realty: "Hi ACNi, I want a demo for my project.",
-    fitness: "Hi ACNi, I would like to know about ACNi Fitness."
+    fitness: "Hi ACNi, I would like to know about ACNi Fitness.",
+    partnerElite: "Hi ACNi, I would like to enquire about elite Space Concepts — Architecture / Builders / Interiors. Ref: ACNI-WEB-ELITE",
+    partnerSunny: "Hi ACNi, I would like to enquire about Sunny Hyderabadi Biryani House — corporate event / bulk order. Ref: ACNI-WEB-SUNNY"
   },
 
   // Verified V2 media assets (all copied into dist/assets/)
@@ -71,9 +80,11 @@ window.ACNI_CONFIG = {
         id: "kit-2",
         type: "video",
         src: "./assets/kit-2.mp4",
-        poster: "./assets/kit-1.jpg",
+        poster: "",
+        posterFrameTime: 0.5,
+        duration: "4s",
         title: { en: "Logo Animation Reveal", ta: "Logo Animation Reveal" },
-        meta: { en: "Silent motion sample", ta: "Silent motion மாதிரி" }
+        meta: { en: "4s silent motion reveal", ta: "4s silent motion மாதிரி" }
       },
       {
         id: "kit-3",
@@ -81,6 +92,7 @@ window.ACNI_CONFIG = {
         srcEn: "./assets/kit-3.mp4",
         srcTa: "./assets/kit-3-ta.mp4",
         poster: "./assets/kit-1.jpg",
+        duration: "18s",
         title: { en: "18s Promo Reel Sample", ta: "18s Promo Reel மாதிரி" },
         meta: { en: "EN / TA language versions", ta: "EN / தமிழ் பதிப்புகள்" }
       },
