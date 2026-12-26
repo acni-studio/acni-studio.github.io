@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>ACNi — Brand Kit, Websites, Realty &amp; Fitness</title>
-  <meta name="description" content="ACNi Chennai — Brand Kit, Business Websites, ACNi Landmark Realty (Code 2 Concrete), and ACNi Fitness." />
-  <meta name="theme-color" content="#061410" />
+  <title>ACNi — Brand Kit, Websites, Realty, Fitness &amp; Digital Store</title>
+  <meta name="description" content="ACNi Chennai — 4-in-1 Brand Kit, Business Websites, ACNi Landmark Realty (Code 2 Concrete), ACNi Fitness, and Digital Store." />
+  <meta name="theme-color" content="#04110D" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
@@ -14,11 +14,11 @@
 <body>
   <a class="skip-link" href="#main" data-i18n="skipLink">முக்கிய பகுதிக்குச் செல்லவும்</a>
 
-  <!-- Header -->
+  <!-- Header (strictly neutral text ACNi until group mark is provided) -->
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a class="brand-mark" href="#top" aria-label="ACNi">
-        <span class="brand-logo-slot" id="brand-logo-slot">ACNi</span>
+        <span class="brand-wordmark">ACNi</span>
       </a>
 
       <nav class="desktop-nav" aria-label="Primary navigation">
@@ -29,6 +29,8 @@
         <a href="#realty">Realty</a>
         <span class="nav-sep" aria-hidden="true">·</span>
         <a href="#fitness">Fitness</a>
+        <span class="nav-sep" aria-hidden="true">·</span>
+        <a href="#store" data-i18n="navStore">டிஜிட்டல் ஸ்டோர்</a>
       </nav>
 
       <div class="header-actions">
@@ -66,10 +68,12 @@
     <div class="mobile-menu" id="mobile-menu" hidden>
       <div class="container mobile-menu-inner">
         <nav class="mobile-nav" aria-label="Mobile navigation">
+          <a href="#services" data-i18n="navServices">சேவைகள்</a>
           <a href="#brand-kit">Brand Kit</a>
           <a href="#websites">Websites</a>
           <a href="#realty">Realty</a>
           <a href="#fitness">Fitness</a>
+          <a href="#store" data-i18n="navStore">டிஜிட்டல் ஸ்டோர்</a>
         </nav>
         <div class="mobile-menu-footer">
           <div class="lang-toggle lang-toggle-mobile" role="group" aria-label="Language switch">
@@ -85,52 +89,233 @@
   </header>
 
   <main id="main">
-    <!-- 1. HERO -->
+    <!-- 1. IMMERSIVE CINEMATIC HERO -->
     <section class="section hero-section" aria-labelledby="hero-title">
-      <div class="ambient ambient-gold" aria-hidden="true"></div>
+      <div class="hero-backdrop" aria-hidden="true">
+        <div class="ambient ambient-midnight"></div>
+        <div class="ambient ambient-emerald"></div>
+        <div class="ambient ambient-gold"></div>
+        <div class="grid-sheen"></div>
+      </div>
+
       <div class="container hero-grid">
         <div class="hero-copy">
           <p class="eyebrow"><span class="brand-exact">ACNi</span> · Chennai</p>
-          <h1 id="hero-title" class="hero-title" data-i18n="heroTitle">உங்கள் தொழிலுக்கு ஒரு தரமான அடையாளம்.</h1>
-          <p class="hero-sub" data-i18n="heroSub">Logo, reel, website — எல்லாம் ஒரே இடத்தில்.</p>
+          <h1 id="hero-title" class="hero-title" data-i18n="heroTitle">ஒரே அடையாளம். வளர நான்கு வழிகள்.</h1>
+          <p class="hero-sub" data-i18n="heroSub">Brand kit, website, digital realty showcase, மற்றும் உங்களுக்கான fitness வழிகாட்டுதல் — எல்லாம் ஒரே இடத்தில்.</p>
 
           <div class="btn-group">
-            <a class="btn btn-secondary" href="#brand-kit" data-i18n="heroCtaWork">வேலைகளைப் பாருங்கள்</a>
             <a class="btn btn-gold" data-wa="general" href="https://wa.me/918610080715" target="_blank" rel="noopener noreferrer" data-i18n="heroCtaWa">WhatsApp-ல் பேசுங்கள்</a>
+            <a class="btn btn-secondary" href="#services" data-i18n="heroCtaWork">வேலைகளைப் பாருங்கள்</a>
+          </div>
+
+          <div class="hero-pillars" aria-label="Service shortcuts">
+            <a href="#brand-kit" class="pillar-pill pillar-motion">Motion Studio</a>
+            <a href="#websites" class="pillar-pill pillar-web">Websites</a>
+            <a href="#realty" class="pillar-pill pillar-realty">Landmark Realty</a>
+            <a href="#fitness" class="pillar-pill pillar-fitness">Fitness</a>
           </div>
         </div>
 
-        <div class="hero-visual" id="hero-visual" aria-label="Hero showcase">
-          <!-- Populated cleanly by app.js with video+poster or labelled placeholder -->
+        <div class="hero-cinema" id="hero-cinema">
+          <div class="cinema-frame">
+            <img
+              id="hero-poster-img"
+              src="./assets/hero.jpg"
+              alt="ACNi Motion Studio, Landmark Realty, and Fitness Protocol showcase preview"
+              fetchpriority="high"
+            />
+            <video
+              id="hero-video"
+              muted
+              loop
+              playsinline
+              preload="none"
+              poster="./assets/hero.jpg"
+              aria-label="ACNi silent showcase montage"
+              hidden
+            >
+              <source src="./assets/hero.mp4" type="video/mp4" />
+            </video>
+
+            <div class="cinema-scrim" aria-hidden="true"></div>
+            <div class="cinema-top-bar">
+              <span class="badge badge-glass" data-i18n="heroBadge">Silent Showcase</span>
+            </div>
+
+            <button
+              type="button"
+              class="cinema-toggle-btn"
+              id="hero-play-btn"
+              aria-pressed="false"
+              aria-label="Play hero showcase video"
+            >
+              <span class="cinema-play-icon" id="hero-play-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="7,5 19,12 7,19"></polygon>
+                </svg>
+              </span>
+              <span id="hero-play-label" data-i18n="playShowreel">Showreel இயக்கு</span>
+            </button>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- 2. BRAND KIT (ACNi Motion Studio) -->
-    <section class="section section-surface" id="brand-kit" aria-labelledby="brand-kit-title">
+    <!-- 2. INTERACTIVE 2x2 BENTO SERVICE HUB -->
+    <section class="section section-bento" id="services" aria-labelledby="services-title">
       <div class="container">
         <div class="section-head reveal">
-          <p class="eyebrow eyebrow-gold"><span class="brand-exact">ACNi</span> Motion Studio</p>
-          <h2 id="brand-kit-title" class="section-title">Brand Kit</h2>
-          <p class="section-lead" id="brand-kit-copy">3D Logo, Logo Animation, Services Poster, Promo Reel. New Year offer ₹599 — முதல் 10 பேருக்கு.</p>
+          <p class="eyebrow eyebrow-gold"><span class="brand-exact">ACNi</span> · Ecosystem</p>
+          <h2 id="services-title" class="section-title" data-i18n="bentoTitle">நான்கு துறைகள். தெளிவான தீர்வுகள்.</h2>
+          <p class="section-lead" data-i18n="bentoLead">தொழில் வளர்ச்சி, டிஜிட்டல் அடையாளம், ரியல் எஸ்டேட் காட்சிப்படுத்தல் மற்றும் உங்களுக்கான fitness வழிகாட்டுதல்.</p>
         </div>
 
-        <div class="kit-grid reveal" id="kit-grid">
-          <!-- Populated cleanly by app.js with kit-1, kit-2, kit-3 -->
+        <div class="bento-grid">
+          <!-- Bento 1: Motion Studio -->
+          <article class="bento-card bento-motion reveal">
+            <div class="bento-visual bento-visual-motion">
+              <div class="logo-stage logo-stage-navy">
+                <img src="./assets/logo-motion.png" alt="ACNi Motion Studio logo" loading="lazy" />
+              </div>
+              <div class="bento-thumb-strip">
+                <img src="./assets/kit-1.jpg" alt="3D salon logo still sample" loading="lazy" />
+                <span class="badge badge-gold bento-corner">₹599</span>
+              </div>
+            </div>
+            <div class="bento-body">
+              <div class="bento-eyebrow">
+                <span class="dot dot-gold" aria-hidden="true"></span>
+                <span><span class="brand-exact">ACNi</span> Motion Studio</span>
+              </div>
+              <h3>4-in-1 Brand Kit</h3>
+              <p data-i18n="bentoMotionDesc">3D Logo, Logo Animation, Services Poster, Promo Reel. New Year offer ₹599 — முதல் 10 பேருக்கு.</p>
+              <div class="bento-actions">
+                <a class="bento-link" href="#brand-kit" data-i18n="viewSamples">மாதிரிகளைப் பாருங்கள் →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Bento 2: Business Websites -->
+          <article class="bento-card bento-web reveal">
+            <div class="bento-visual bento-visual-web">
+              <div class="mini-browser" aria-hidden="true">
+                <div class="mini-browser-top">
+                  <span class="mini-dots"><i></i><i></i><i></i></span>
+                  <span class="mini-bar"></span>
+                </div>
+                <div class="mini-browser-grid">
+                  <div class="mini-col-main">
+                    <span class="mini-line mini-line-lg"></span>
+                    <span class="mini-line"></span>
+                    <span class="mini-line mini-line-short"></span>
+                    <span class="mini-pill">WhatsApp →</span>
+                  </div>
+                  <div class="mini-phone">
+                    <span class="mini-notch"></span>
+                    <span class="mini-phone-block"></span>
+                    <span class="mini-phone-btn"></span>
+                  </div>
+                </div>
+              </div>
+              <span class="badge badge-cyan bento-corner">SAMPLE</span>
+            </div>
+            <div class="bento-body">
+              <div class="bento-eyebrow">
+                <span class="dot dot-cyan" aria-hidden="true"></span>
+                <span data-i18n="bentoWebEyebrow">Digital Presence</span>
+              </div>
+              <h3>Business Websites</h3>
+              <p data-i18n="websitesBody">உங்கள் தொழிலுக்கு mobile-ல் அழகாகத் தெரியும் website. வாடிக்கையாளர் ஒரே tap-ல் உங்களை WhatsApp செய்யலாம்.</p>
+              <div class="bento-actions">
+                <a class="bento-link" href="#websites" data-i18n="tryPreview">Device preview பாருங்கள் →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Bento 3: Landmark Realty -->
+          <article class="bento-card bento-realty reveal">
+            <div class="bento-visual bento-visual-realty">
+              <div class="logo-stage logo-stage-obsidian">
+                <img src="./assets/logo-realty-portrait.png" alt="ACNi Landmark Realty Code 2 Concrete logo" loading="lazy" />
+              </div>
+              <div class="bento-thumb-strip">
+                <img src="./assets/realty.jpg" alt="ACNi digital realty visualization preview" loading="lazy" />
+                <span class="badge badge-emerald bento-corner">PREVIEW</span>
+              </div>
+            </div>
+            <div class="bento-body">
+              <div class="bento-eyebrow">
+                <span class="dot dot-emerald" aria-hidden="true"></span>
+                <span><span class="brand-exact">ACNi</span> Landmark Realty</span>
+              </div>
+              <h3>For Promoters &amp; Builders</h3>
+              <p data-i18n="realtyBody">Plot map, project website, showcase video.</p>
+              <div class="bento-actions">
+                <a class="bento-link" href="#realty" data-i18n="viewPreview">காட்சிப்படுத்தலைப் பாருங்கள் →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Bento 4: ACNi Fitness -->
+          <article class="bento-card bento-fitness reveal">
+            <div class="bento-visual bento-visual-fitness">
+              <div class="logo-stage logo-stage-forest">
+                <img src="./assets/logo-fitness.png" alt="ACNi Fitness Protocol logo" loading="lazy" />
+              </div>
+              <div class="bento-thumb-strip">
+                <img src="./assets/fitness.jpg" alt="ACNi Fitness Protocol brand reveal frame" loading="lazy" />
+                <span class="badge badge-fitness bento-corner">18+</span>
+              </div>
+            </div>
+            <div class="bento-body">
+              <div class="bento-eyebrow">
+                <span class="dot dot-fitness" aria-hidden="true"></span>
+                <span><span class="brand-exact">ACNi</span> Fitness</span>
+              </div>
+              <h3>Personalized Fitness Solutions</h3>
+              <p data-i18n="fitnessLead">14 ஆண்டு fitness அனுபவத்தின் வழிகாட்டுதல்.</p>
+              <div class="bento-actions">
+                <a class="bento-link" href="#fitness" data-i18n="exploreFitness">விவரம் பாருங்கள் →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. BRAND KIT PORTFOLIO & LIGHTBOX (ACNi Motion Studio) -->
+    <section class="section section-motion" id="brand-kit" aria-labelledby="brand-kit-title">
+      <div class="ambient ambient-motion-deep" aria-hidden="true"></div>
+      <div class="container">
+        <div class="split-head reveal">
+          <div class="split-head-copy">
+            <p class="eyebrow eyebrow-gold"><span class="brand-exact">ACNi</span> Motion Studio</p>
+            <h2 id="brand-kit-title" class="section-title">4-in-1 Brand Kit</h2>
+            <p class="section-lead" id="brand-kit-copy">3D Logo, Logo Animation, Services Poster, Promo Reel. New Year offer ₹599 — முதல் 10 பேருக்கு.</p>
+          </div>
+          <div class="brand-logo-tile logo-stage-navy">
+            <img src="./assets/logo-motion.png" alt="ACNi Motion Studio original artwork" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="kit-grid" id="kit-grid">
+          <!-- Populated dynamically from config.js with real samples & EN/TA switcher -->
         </div>
 
         <div class="section-action reveal">
           <a class="btn btn-gold" data-wa="brandKit" href="https://wa.me/918610080715" target="_blank" rel="noopener noreferrer" data-i18n="kitCta">Kit விவரம் கேளுங்கள்</a>
+          <span class="action-hint" data-i18n="tapToExpand">எந்த மாதிரியையும் தட்டி முழுத்திரையில் பாருங்கள்</span>
         </div>
       </div>
     </section>
 
-    <!-- 3. BUSINESS WEBSITES -->
-    <section class="section" id="websites" aria-labelledby="websites-title">
+    <!-- 4. BUSINESS WEBSITES (Interactive Device Preview) -->
+    <section class="section section-web" id="websites" aria-labelledby="websites-title">
       <div class="container">
         <div class="websites-layout">
           <div class="websites-copy reveal">
-            <p class="eyebrow eyebrow-gold"><span class="brand-exact">ACNi</span></p>
+            <p class="eyebrow eyebrow-cyan"><span class="brand-exact">ACNi</span> · Web</p>
             <h2 id="websites-title" class="section-title">Business Websites</h2>
             <p class="section-lead" data-i18n="websitesBody">உங்கள் தொழிலுக்கு mobile-ல் அழகாகத் தெரியும் website. வாடிக்கையாளர் ஒரே tap-ல் உங்களை WhatsApp செய்யலாம்.</p>
 
@@ -152,22 +337,20 @@
               </button>
             </div>
 
-            <div class="section-action-inline">
-              <a class="btn btn-gold" data-wa="website" href="https://wa.me/918610080715" target="_blank" rel="noopener noreferrer" data-i18n="websitesCta">Website பற்றி கேளுங்கள்</a>
+            <div class="btn-group section-action-inline">
+              <a class="btn btn-cyan" data-wa="website" href="https://wa.me/918610080715" target="_blank" rel="noopener noreferrer" data-i18n="websitesCta">Website பற்றி கேளுங்கள்</a>
             </div>
           </div>
 
           <div class="preview-stage reveal">
             <div class="preview-meta">
-              <span class="badge badge-gold">SAMPLE</span>
+              <span class="badge badge-cyan">SAMPLE</span>
               <span class="preview-caption" id="preview-caption">Desktop view · Marigold Bakehouse</span>
             </div>
 
             <div class="device-frame is-desktop" id="bakery-frame" aria-label="Sample bakery website preview">
               <div class="browser-bar" aria-hidden="true">
-                <span class="browser-dots">
-                  <i></i><i></i><i></i>
-                </span>
+                <span class="browser-dots"><i></i><i></i><i></i></span>
                 <span class="browser-url">marigoldbakehouse.example</span>
               </div>
 
@@ -222,14 +405,29 @@
       </div>
     </section>
 
-    <!-- 4. FOR PROMOTERS & BUILDERS (ACNi Landmark Realty) -->
-    <section class="section section-surface" id="realty" aria-labelledby="realty-title">
+    <!-- 5. ACNi LANDMARK REALTY -->
+    <section class="section section-realty" id="realty" aria-labelledby="realty-title">
       <div class="container">
         <div class="realty-grid">
           <div class="realty-copy reveal">
-            <p class="eyebrow eyebrow-gold"><span class="brand-exact">ACNi</span> Landmark Realty</p>
+            <p class="eyebrow eyebrow-gold"><span class="brand-exact">ACNi</span> Landmark Realty · Code 2 Concrete</p>
             <h2 id="realty-title" class="section-title">For Promoters &amp; Builders</h2>
             <p class="section-lead" data-i18n="realtyBody">Plot map, project website, showcase video.</p>
+
+            <p class="honest-note" data-i18n="realtyNote">எடுத்துக்காட்டு டிஜிட்டல் காட்சிப்படுத்தல் மட்டுமே. அரசு ஒப்புதல்கள் அல்லது நில அளவீடுகள் தனிப்பட்ட முறையில் சரிபார்க்கப்பட்டதாகக் குறிப்பிடவில்லை.</p>
+
+            <!-- Original Realty identity marks preserved intact (never cropped/recolored) -->
+            <div class="realty-identity-strip" aria-label="ACNi Landmark Realty original marks">
+              <div class="identity-tile identity-square">
+                <img src="./assets/logo-realty.png" alt="ACNi Landmark Realty square logo" loading="lazy" />
+              </div>
+              <div class="identity-tile identity-square identity-badge-bg">
+                <img src="./assets/logo-realty-badge.png" alt="ACNi Landmark Realty emblem" loading="lazy" />
+              </div>
+              <div class="identity-tile identity-portrait">
+                <img src="./assets/logo-realty-portrait.png" alt="ACNi Landmark Realty Code 2 Concrete logo" loading="lazy" />
+              </div>
+            </div>
 
             <div class="btn-group realty-actions">
               <a class="btn btn-gold" data-wa="realty" href="https://wa.me/918610080715" target="_blank" rel="noopener noreferrer" data-i18n="realtyCta">உங்கள் project-க்கு demo கேளுங்கள்</a>
@@ -237,52 +435,187 @@
             </div>
           </div>
 
-          <div class="realty-visual reveal" id="realty-visual" aria-label="Realty preview">
-            <!-- Populated cleanly by app.js with realty.mp4/realty.jpg or labelled placeholder -->
+          <div class="realty-cinema reveal">
+            <div class="vertical-showcase">
+              <span class="badge badge-emerald media-badge-corner">PREVIEW</span>
+              <video
+                id="realty-video"
+                muted
+                loop
+                playsinline
+                preload="none"
+                poster="./assets/realty.jpg"
+                aria-label="ACNi Landmark Realty digital showcase excerpt"
+              >
+                <source src="./assets/realty.mp4" type="video/mp4" />
+              </video>
+              <button
+                type="button"
+                class="video-overlay-btn"
+                data-inline-video="realty-video"
+                aria-pressed="false"
+                aria-label="Play Realty preview video"
+              >
+                <span class="play-ring" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <polygon points="7,5 19,12 7,19"></polygon>
+                  </svg>
+                </span>
+              </button>
+            </div>
+            <p class="media-caption" data-i18n="realtyCaption">Thaiyur digital showcase excerpt · Silent preview</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 5. ACNi FITNESS -->
-    <section class="section fitness-section" id="fitness" aria-labelledby="fitness-title">
+    <!-- 6. ACNi FITNESS -->
+    <section class="section section-fitness" id="fitness" aria-labelledby="fitness-title">
       <div class="ambient ambient-fitness" aria-hidden="true"></div>
       <div class="container">
         <div class="fitness-panel reveal">
-          <div class="fitness-head">
-            <p class="eyebrow eyebrow-fitness"><span class="brand-exact">ACNi</span> Fitness</p>
-            <h2 id="fitness-title" class="section-title">Personalized Fitness Solutions</h2>
-            <p class="fitness-lead" data-i18n="fitnessLead">14 ஆண்டு fitness அனுபவத்தின் வழிகாட்டுதல்.</p>
-          </div>
+          <div class="fitness-layout">
+            <div class="fitness-copy">
+              <div class="fitness-brand-row">
+                <div class="fitness-logo-pill logo-stage-forest">
+                  <img src="./assets/logo-fitness.png" alt="ACNi Fitness Protocol logo" loading="lazy" />
+                </div>
+                <div>
+                  <p class="eyebrow eyebrow-fitness"><span class="brand-exact">ACNi</span> Fitness</p>
+                  <h2 id="fitness-title" class="section-title">Personalized Fitness Solutions</h2>
+                </div>
+              </div>
 
-          <div class="fitness-items">
-            <article class="fitness-item">
-              <span class="fitness-index" aria-hidden="true">01</span>
-              <h3 data-i18n="fitnessItem1">உங்களுக்கான பயிற்சி அட்டவணை</h3>
-            </article>
-            <article class="fitness-item">
-              <span class="fitness-index" aria-hidden="true">02</span>
-              <h3 data-i18n="fitnessItem2">உங்களுக்கான உணவு வழிகாட்டுதல்</h3>
-            </article>
-            <article class="fitness-item">
-              <span class="fitness-index" aria-hidden="true">03</span>
-              <h3 data-i18n="fitnessItem3">பயிற்சி reference video</h3>
-            </article>
-          </div>
+              <p class="fitness-lead" data-i18n="fitnessLead">14 ஆண்டு fitness அனுபவத்தின் வழிகாட்டுதல்.</p>
 
-          <div class="fitness-details">
-            <p class="fitness-how" data-i18n="fitnessHow">உங்கள் உயரம், எடை, தினசரி உணவு, வேலை விவரங்களை WhatsApp-ல் private-ஆக அனுப்புங்கள். அதற்கேற்ப plan தயார் செய்வோம்.</p>
-            <p class="fitness-note" data-i18n="fitnessSmall">18 வயதுக்கு மேற்பட்டவர்களுக்கு. இது மருத்துவ சிகிச்சை அல்ல. உடல்நலப் பிரச்சனை, காயம் அல்லது கர்ப்பம் இருந்தால் முதலில் மருத்துவரிடம் கேளுங்கள்.</p>
-          </div>
+              <div class="fitness-items">
+                <article class="fitness-item">
+                  <span class="fitness-index" aria-hidden="true">01</span>
+                  <h3 data-i18n="fitnessItem1">உங்களுக்கான பயிற்சி அட்டவணை</h3>
+                </article>
+                <article class="fitness-item">
+                  <span class="fitness-index" aria-hidden="true">02</span>
+                  <h3 data-i18n="fitnessItem2">உங்களுக்கான உணவு வழிகாட்டுதல்</h3>
+                </article>
+                <article class="fitness-item">
+                  <span class="fitness-index" aria-hidden="true">03</span>
+                  <h3 data-i18n="fitnessItem3">பயிற்சி reference video</h3>
+                </article>
+              </div>
 
-          <div class="fitness-action">
-            <a class="btn btn-fitness" data-wa="fitness" href="https://wa.me/918610080715" target="_blank" rel="noopener noreferrer" data-i18n="fitnessCta">Fitness பற்றி கேளுங்கள்</a>
+              <div class="fitness-details">
+                <p class="fitness-how" data-i18n="fitnessHow">உங்கள் உயரம், எடை, தினசரி உணவு, வேலை விவரங்களை WhatsApp-ல் private-ஆக அனுப்புங்கள். அதற்கேற்ப plan தயார் செய்வோம்.</p>
+                <p class="fitness-note" data-i18n="fitnessSmall">18 வயதுக்கு மேற்பட்டவர்களுக்கு. இது மருத்துவ சிகிச்சை அல்ல. உடல்நலப் பிரச்சனை, காயம் அல்லது கர்ப்பம் இருந்தால் முதலில் மருத்துவரிடம் கேளுங்கள்.</p>
+              </div>
+
+              <div class="fitness-action">
+                <a class="btn btn-fitness" data-wa="fitness" href="https://wa.me/918610080715" target="_blank" rel="noopener noreferrer" data-i18n="fitnessCta">Fitness பற்றி கேளுங்கள்</a>
+              </div>
+            </div>
+
+            <div class="fitness-cinema">
+              <div class="vertical-showcase vertical-showcase-fitness">
+                <span class="badge badge-fitness media-badge-corner" data-i18n="brandRevealBadge">Brand Reveal</span>
+                <video
+                  id="fitness-video"
+                  muted
+                  loop
+                  playsinline
+                  preload="none"
+                  poster="./assets/fitness.jpg"
+                  aria-label="ACNi Fitness Protocol brand logo reveal"
+                >
+                  <source src="./assets/fitness.mp4" type="video/mp4" />
+                </video>
+                <button
+                  type="button"
+                  class="video-overlay-btn"
+                  data-inline-video="fitness-video"
+                  aria-pressed="false"
+                  aria-label="Play Fitness brand reveal video"
+                >
+                  <span class="play-ring play-ring-fitness" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <polygon points="7,5 19,12 7,19"></polygon>
+                    </svg>
+                  </span>
+                </button>
+              </div>
+              <p class="media-caption" data-i18n="fitnessCaption">Brand logo reveal only · Not a client result or tutorial</p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 6. HOW IT WORKS -->
+    <!-- 7. DIGITAL STORE (NEW — Gumroad & Topmate) -->
+    <section class="section section-store" id="store" aria-labelledby="store-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow eyebrow-gold" data-i18n="storeEyebrow">டிஜிட்டல் ஸ்டோர்</p>
+          <h2 id="store-title" class="section-title" data-i18n="storeTitle">Tools, planners &amp; digital packs.</h2>
+          <p class="section-lead" data-i18n="storeLead">தனிப்பயன் சேவைகளுக்கு WhatsApp பயன்படுத்தவும். தயார் நிலை டிஜிட்டல் கருவிகள் மற்றும் டெம்ப்ளேட்களுக்கு எங்கள் அதிகாரப்பூர்வ storefront-களைப் பாருங்கள்.</p>
+        </div>
+
+        <div class="store-grid">
+          <article class="store-card store-card-gumroad reveal">
+            <div class="store-card-top">
+              <span class="store-label">Gumroad</span>
+              <span class="badge badge-glass" data-i18n="externalStoreBadge">External Store</span>
+            </div>
+            <h3 data-i18n="gumroadTitle">Digital tools, planners &amp; templates</h3>
+            <p data-i18n="gumroadDesc">டிஜிட்டல் கருவிகள், பிளானர்கள் மற்றும் டெம்ப்ளேட்களைப் பாருங்கள்.</p>
+            <div class="store-card-action">
+              <a
+                class="btn btn-gold"
+                id="gumroad-link"
+                href="https://acni.gumroad.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Explore Gumroad (opens in a new tab)"
+              >
+                <span data-i18n="gumroadCta">Explore Gumroad</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="store-card store-card-topmate reveal">
+            <div class="store-card-top">
+              <span class="store-label">Topmate</span>
+              <span class="badge badge-glass" data-i18n="externalStoreBadge">External Store</span>
+            </div>
+            <h3 data-i18n="topmateTitle">Digital products &amp; packs</h3>
+            <p data-i18n="topmateDesc">ACNi டிஜிட்டல் தயாரிப்புகள் மற்றும் பேக்குகளைப் பாருங்கள்.</p>
+            <div class="store-card-action">
+              <a
+                class="btn btn-secondary store-btn-outline"
+                id="topmate-link"
+                href="https://topmate.io/acni/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Explore Topmate (opens in a new tab)"
+              >
+                <span data-i18n="topmateCta">Explore Topmate</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <p class="store-disclaimer reveal" data-i18n="storeDisclaimer">விலை மற்றும் checkout விவரங்கள் அந்தந்த storefront-ல் இருக்கும். இவை திட்டமிடல் கருவிகள் மற்றும் டெம்ப்ளேட்கள் மட்டுமே; மருத்துவ, சட்ட அல்லது நிதி ஆலோசனை அல்ல.</p>
+      </div>
+    </section>
+
+    <!-- 8. HOW IT WORKS -->
     <section class="section section-surface" id="how-it-works" aria-labelledby="how-title">
       <div class="container">
         <div class="section-head section-head-compact reveal">
@@ -290,7 +623,7 @@
           <h2 id="how-title" class="section-title">How It Works</h2>
         </div>
 
-        <ol class="steps-rail reveal" id="steps-rail">
+        <ol class="steps-rail reveal">
           <li class="step-item">
             <span class="step-num" aria-hidden="true">01</span>
             <span class="step-label" data-i18n="step1">WhatsApp செய்யுங்கள்</span>
@@ -316,6 +649,18 @@
             <span class="step-label" data-i18n="step5">delivery</span>
           </li>
         </ol>
+
+        <!-- Gated Services PDF brochure link (hidden until SHOW_SERVICES_PDF = true after founder approval) -->
+        <div class="brochure-wrap reveal" id="brochure-wrap" hidden>
+          <a class="btn btn-secondary" id="services-pdf-link" href="./assets/services.pdf" target="_blank" rel="noopener noreferrer" download>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span data-i18n="brochureCta">Services Summary (PDF)</span>
+          </a>
+        </div>
       </div>
     </section>
   </main>
@@ -323,10 +668,23 @@
   <!-- FOOTER -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-brand">ACNi</div>
+      <div class="footer-brand-row">
+        <div class="footer-brand">ACNi</div>
+        <div class="footer-store-links">
+          <a href="https://acni.gumroad.com/" target="_blank" rel="noopener noreferrer">Gumroad</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://topmate.io/acni/" target="_blank" rel="noopener noreferrer">Topmate</a>
+          <span id="footer-pdf-wrap" hidden>
+            <span aria-hidden="true">·</span>
+            <a id="footer-pdf-link" href="./assets/services.pdf" target="_blank" rel="noopener noreferrer">Services PDF</a>
+          </span>
+        </div>
+      </div>
+
       <p class="footer-subbrands">
         ACNi Motion Studio <span aria-hidden="true">·</span> ACNi Landmark Realty <span aria-hidden="true">|</span> Code 2 Concrete <span aria-hidden="true">·</span> ACNi Fitness
       </p>
+
       <p class="footer-contact">
         <a id="footer-phone" href="tel:+918610080715">+91 86100 80715</a>
         <span aria-hidden="true">·</span>
@@ -337,9 +695,33 @@
     </div>
   </footer>
 
-  <!-- Sticky Mobile WhatsApp CTA -->
+  <!-- Single Sticky Mobile WhatsApp CTA -->
   <div class="sticky-wa-bar">
     <a class="btn btn-gold btn-block sticky-wa-btn" data-wa="general" href="https://wa.me/918610080715" target="_blank" rel="noopener noreferrer" data-i18n="stickyWa">WhatsApp-ல் பேசுங்கள்</a>
+  </div>
+
+  <!-- Portfolio Cinema Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-dialog">
+      <div class="lightbox-header">
+        <div>
+          <span class="badge badge-gold">SAMPLE</span>
+          <h3 id="lightbox-title" class="lightbox-title">Sample</h3>
+        </div>
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close preview">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="lightbox-stage" id="lightbox-stage"></div>
+      <div class="lightbox-footer">
+        <p class="lightbox-caption" id="lightbox-caption"></p>
+        <a class="btn btn-gold btn-sm" data-wa="brandKit" href="https://wa.me/918610080715" target="_blank" rel="noopener noreferrer" data-i18n="kitCta">Kit விவரம் கேளுங்கள்</a>
+      </div>
+    </div>
   </div>
 
   <script src="./config.js"></script>

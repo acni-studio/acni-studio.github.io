@@ -8,17 +8,33 @@
 
   var I18N = {
     ta: {
-      pageTitle: "ACNi — Brand Kit, Websites, Realty & Fitness",
+      pageTitle: "ACNi — Brand Kit, Websites, Realty, Fitness & Digital Store",
       skipLink: "முக்கிய பகுதிக்குச் செல்லவும்",
-      heroTitle: "உங்கள் தொழிலுக்கு ஒரு தரமான அடையாளம்.",
-      heroSub: "Logo, reel, website — எல்லாம் ஒரே இடத்தில்.",
-      heroCtaWork: "வேலைகளைப் பாருங்கள்",
+      navServices: "சேவைகள்",
+      navStore: "டிஜிட்டல் ஸ்டோர்",
+      heroTitle: "ஒரே அடையாளம். வளர நான்கு வழிகள்.",
+      heroSub: "Brand kit, website, digital realty showcase, மற்றும் உங்களுக்கான fitness வழிகாட்டுதல் — எல்லாம் ஒரே இடத்தில்.",
       heroCtaWa: "WhatsApp-ல் பேசுங்கள்",
+      heroCtaWork: "வேலைகளைப் பாருங்கள்",
+      heroBadge: "Silent Showcase",
+      playShowreel: "Showreel இயக்கு",
+      pauseShowreel: "நிறுத்து",
+      bentoTitle: "நான்கு துறைகள். தெளிவான தீர்வுகள்.",
+      bentoLead: "தொழில் வளர்ச்சி, டிஜிட்டல் அடையாளம், ரியல் எஸ்டேட் காட்சிப்படுத்தல் மற்றும் உங்களுக்கான fitness வழிகாட்டுதல்.",
+      bentoMotionDesc: "3D Logo, Logo Animation, Services Poster, Promo Reel. New Year offer ₹599 — முதல் 10 பேருக்கு.",
+      bentoWebEyebrow: "Digital Presence",
+      viewSamples: "மாதிரிகளைப் பாருங்கள் →",
+      tryPreview: "Device preview பாருங்கள் →",
+      viewPreview: "காட்சிப்படுத்தலைப் பாருங்கள் →",
+      exploreFitness: "விவரம் பாருங்கள் →",
       kitCta: "Kit விவரம் கேளுங்கள்",
+      tapToExpand: "எந்த மாதிரியையும் தட்டி முழுத்திரையில் பாருங்கள்",
       websitesBody: "உங்கள் தொழிலுக்கு mobile-ல் அழகாகத் தெரியும் website. வாடிக்கையாளர் ஒரே tap-ல் உங்களை WhatsApp செய்யலாம்.",
       websitesCta: "Website பற்றி கேளுங்கள்",
       realtyBody: "Plot map, project website, showcase video.",
+      realtyNote: "எடுத்துக்காட்டு டிஜிட்டல் காட்சிப்படுத்தல் மட்டுமே. அரசு ஒப்புதல்கள் அல்லது நில அளவீடுகள் தனிப்பட்ட முறையில் சரிபார்க்கப்பட்டதாகக் குறிப்பிடவில்லை.",
       realtyCta: "உங்கள் project-க்கு demo கேளுங்கள்",
+      realtyCaption: "Thaiyur digital showcase excerpt · Silent preview",
       fitnessLead: "14 ஆண்டு fitness அனுபவத்தின் வழிகாட்டுதல்.",
       fitnessItem1: "உங்களுக்கான பயிற்சி அட்டவணை",
       fitnessItem2: "உங்களுக்கான உணவு வழிகாட்டுதல்",
@@ -26,32 +42,59 @@
       fitnessHow: "உங்கள் உயரம், எடை, தினசரி உணவு, வேலை விவரங்களை WhatsApp-ல் private-ஆக அனுப்புங்கள். அதற்கேற்ப plan தயார் செய்வோம்.",
       fitnessSmall: "18 வயதுக்கு மேற்பட்டவர்களுக்கு. இது மருத்துவ சிகிச்சை அல்ல. உடல்நலப் பிரச்சனை, காயம் அல்லது கர்ப்பம் இருந்தால் முதலில் மருத்துவரிடம் கேளுங்கள்.",
       fitnessCta: "Fitness பற்றி கேளுங்கள்",
+      brandRevealBadge: "Brand Reveal",
+      fitnessCaption: "Brand logo reveal மட்டுமே · வாடிக்கையாளர் முடிவு அல்லது பயிற்சி வீடியோ அல்ல",
+      storeEyebrow: "டிஜிட்டல் ஸ்டோர்",
+      storeTitle: "கருவிகள், பிளானர்கள் & டிஜிட்டல் பேக்குகள்.",
+      storeLead: "தனிப்பயன் சேவைகளுக்கு WhatsApp பயன்படுத்தவும். தயார் நிலை டிஜிட்டல் கருவிகள் மற்றும் டெம்ப்ளேட்களுக்கு எங்கள் அதிகாரப்பூர்வ storefront-களைப் பாருங்கள்.",
+      externalStoreBadge: "வெளி Storefront",
+      gumroadTitle: "டிஜிட்டல் கருவிகள், பிளானர்கள் & டெம்ப்ளேட்கள்",
+      gumroadDesc: "டிஜிட்டல் கருவிகள், பிளானர்கள் மற்றும் டெம்ப்ளேட்களைப் பாருங்கள்.",
+      gumroadCta: "Gumroad-ஐப் பாருங்கள்",
+      topmateTitle: "டிஜிட்டல் தயாரிப்புகள் & பேக்குகள்",
+      topmateDesc: "ACNi டிஜிட்டல் தயாரிப்புகள் மற்றும் பேக்குகளைப் பாருங்கள்.",
+      topmateCta: "Topmate-ஐப் பாருங்கள்",
+      storeDisclaimer: "விலை மற்றும் checkout விவரங்கள் அந்தந்த storefront-ல் இருக்கும். இவை திட்டமிடல் கருவிகள் மற்றும் டெம்ப்ளேட்கள் மட்டுமே; மருத்துவ, சட்ட அல்லது நிதி ஆலோசனை அல்ல.",
       step1: "WhatsApp செய்யுங்கள்",
       step2: "விவரம் அனுப்புங்கள்",
       step3: "sample",
       step4: "மாற்றங்கள்",
       step5: "delivery",
+      brochureCta: "Services Summary (PDF)",
       stickyWa: "WhatsApp-ல் பேசுங்கள்",
       previewDesktop: "Desktop view · Marigold Bakehouse",
       previewMobile: "Mobile view · Marigold Bakehouse",
-      heroPlaceholderSub: "Showreel (hero.mp4 · hero.jpg)",
-      realtyPlaceholderSub: "Project showcase (realty.mp4 · realty.jpg)",
-      kitPlaceholderSub: "Add media in dist/assets/",
-      playVideo: "Play video",
-      pauseVideo: "Pause video"
+      silentNote: "Silent preview · Audio இல்லை",
+      imageNote: "Sample image preview"
     },
     en: {
-      pageTitle: "ACNi — Brand Kit, Websites, Realty & Fitness",
+      pageTitle: "ACNi — Brand Kit, Websites, Realty, Fitness & Digital Store",
       skipLink: "Skip to main content",
-      heroTitle: "A brand your business can be proud of.",
-      heroSub: "Logos, reels and websites in one place.",
-      heroCtaWork: "See our work",
+      navServices: "Services",
+      navStore: "Digital Store",
+      heroTitle: "One brand. Four ways to grow.",
+      heroSub: "Brand kits, mobile-first websites, digital realty showcases and personalized fitness guidance — all in one place.",
       heroCtaWa: "Chat on WhatsApp",
+      heroCtaWork: "See our work",
+      heroBadge: "Silent Showcase",
+      playShowreel: "Play showreel",
+      pauseShowreel: "Pause",
+      bentoTitle: "Four pillars. Built for clarity.",
+      bentoLead: "Brand identity, conversion-ready websites, digital property presentation and personalized fitness guidance.",
+      bentoMotionDesc: "3D logo, logo animation, services poster and promo reel. New Year offer ₹599, first 10 customers.",
+      bentoWebEyebrow: "Digital Presence",
+      viewSamples: "View samples →",
+      tryPreview: "Try device preview →",
+      viewPreview: "View preview →",
+      exploreFitness: "Explore Fitness →",
       kitCta: "Get kit details",
+      tapToExpand: "Tap any sample to open full preview",
       websitesBody: "A website that looks right on a phone. Customers reach you on WhatsApp in one tap.",
       websitesCta: "Ask about a website",
       realtyBody: "Plot maps, project websites and showcase videos.",
+      realtyNote: "Illustrative digital visualization only. Maps and layouts shown are not represented as independently certified approvals.",
       realtyCta: "Request a project demo",
+      realtyCaption: "Thaiyur digital showcase excerpt · Silent preview",
       fitnessLead: "Guided by 14 years of fitness experience.",
       fitnessItem1: "Personalized workout schedule",
       fitnessItem2: "Personalized food guidance",
@@ -59,58 +102,59 @@
       fitnessHow: "Share your height, weight, daily food and activity privately on WhatsApp. We prepare your plan around them.",
       fitnessSmall: "For adults (18+). General fitness guidance, not medical treatment. If you have a health condition, injury or pregnancy, check with your doctor first.",
       fitnessCta: "Ask about Fitness",
+      brandRevealBadge: "Brand Reveal",
+      fitnessCaption: "Brand logo reveal only · Not a client result or exercise tutorial",
+      storeEyebrow: "Digital Store",
+      storeTitle: "Tools, planners & digital packs.",
+      storeLead: "Message us on WhatsApp for custom services. Explore our official external storefronts for ready-to-use digital tools and templates.",
+      externalStoreBadge: "External Store",
+      gumroadTitle: "Digital tools, planners & templates",
+      gumroadDesc: "Explore digital tools, planners and templates.",
+      gumroadCta: "Explore Gumroad",
+      topmateTitle: "Digital products & packs",
+      topmateDesc: "Browse ACNi digital products and packs.",
+      topmateCta: "Explore Topmate",
+      storeDisclaimer: "Current pricing and checkout live directly on each storefront. Products are practical planning tools and templates, not professional medical, legal or financial advice.",
       step1: "Message us",
       step2: "Send details",
       step3: "Sample",
       step4: "Changes",
       step5: "Delivery",
+      brochureCta: "Services Summary (PDF)",
       stickyWa: "Chat on WhatsApp",
       previewDesktop: "Desktop view · Marigold Bakehouse",
       previewMobile: "Mobile view · Marigold Bakehouse",
-      heroPlaceholderSub: "Showreel (hero.mp4 · hero.jpg)",
-      realtyPlaceholderSub: "Project showcase (realty.mp4 · realty.jpg)",
-      kitPlaceholderSub: "Add media in dist/assets/",
-      playVideo: "Play video",
-      pauseVideo: "Pause video"
+      silentNote: "Silent preview · No audio",
+      imageNote: "Sample image preview"
     }
   };
 
   var state = {
     lang: cfg.defaultLang === "en" ? "en" : "ta",
     preview: "desktop",
-    refCode: ""
+    refCode: "",
+    kit3Lang: cfg.defaultLang === "en" ? "en" : "ta",
+    lastFocused: null
   };
 
   function safeStorageGet(key) {
-    try {
-      return window.localStorage.getItem(key);
-    } catch (e) {
-      return null;
-    }
+    try { return window.localStorage.getItem(key); } catch (e) { return null; }
   }
 
   function safeStorageSet(key, value) {
-    try {
-      window.localStorage.setItem(key, value);
-    } catch (e) {
-      /* Ignore storage failures (private mode / restricted file://) */
-    }
+    try { window.localStorage.setItem(key, value); } catch (e) {}
   }
 
   function safeStorageRemove(key) {
-    try {
-      window.localStorage.removeItem(key);
-    } catch (e) {
-      /* Ignore storage failures */
-    }
+    try { window.localStorage.removeItem(key); } catch (e) {}
   }
 
   function resolveReferralCode() {
     var key = cfg.referralStorageKey || "acni_ref_code";
     var now = Date.now();
     var existing = "";
-
     var raw = safeStorageGet(key);
+
     if (raw) {
       try {
         var parsed = JSON.parse(raw);
@@ -130,27 +174,19 @@
       }
     }
 
-    // First valid code wins
-    if (existing) {
-      return existing;
-    }
+    if (existing) return existing;
 
-    var urlCode = "";
     try {
       var params = new URLSearchParams(window.location.search);
       var candidate = (params.get("ref") || "").trim();
       if (REF_REGEX.test(candidate)) {
-        urlCode = candidate.toUpperCase();
-        safeStorageSet(
-          key,
-          JSON.stringify({ code: urlCode, savedAt: now })
-        );
+        var code = candidate.toUpperCase();
+        safeStorageSet(key, JSON.stringify({ code: code, savedAt: now }));
+        return code;
       }
-    } catch (e) {
-      /* Ignore malformed URLs */
-    }
+    } catch (e) {}
 
-    return urlCode;
+    return "";
   }
 
   function buildWhatsAppUrl(messageKey) {
@@ -165,13 +201,353 @@
   function updateWhatsAppLinks() {
     var links = document.querySelectorAll("[data-wa]");
     for (var i = 0; i < links.length; i++) {
-      var key = links[i].getAttribute("data-wa");
-      links[i].setAttribute("href", buildWhatsAppUrl(key));
+      links[i].setAttribute("href", buildWhatsAppUrl(links[i].getAttribute("data-wa")));
+    }
+  }
+
+  function createSvg(type) {
+    var ns = "http://www.w3.org/2000/svg";
+    var svg = document.createElementNS(ns, "svg");
+    svg.setAttribute("width", "18");
+    svg.setAttribute("height", "18");
+    svg.setAttribute("viewBox", "0 0 24 24");
+    svg.setAttribute("fill", "currentColor");
+    svg.setAttribute("aria-hidden", "true");
+    if (type === "pause") {
+      var r1 = document.createElementNS(ns, "rect");
+      r1.setAttribute("x", "6"); r1.setAttribute("y", "4"); r1.setAttribute("width", "4"); r1.setAttribute("height", "16");
+      var r2 = document.createElementNS(ns, "rect");
+      r2.setAttribute("x", "14"); r2.setAttribute("y", "4"); r2.setAttribute("width", "4"); r2.setAttribute("height", "16");
+      svg.appendChild(r1); svg.appendChild(r2);
+    } else if (type === "expand") {
+      svg.setAttribute("fill", "none");
+      svg.setAttribute("stroke", "currentColor");
+      svg.setAttribute("stroke-width", "2");
+      svg.setAttribute("stroke-linecap", "round");
+      svg.setAttribute("stroke-linejoin", "round");
+      var p1 = document.createElementNS(ns, "polyline");
+      p1.setAttribute("points", "15 3 21 3 21 9");
+      var p2 = document.createElementNS(ns, "polyline");
+      p2.setAttribute("points", "9 21 3 21 3 15");
+      var l1 = document.createElementNS(ns, "line");
+      l1.setAttribute("x1", "21"); l1.setAttribute("y1", "3"); l1.setAttribute("x2", "14"); l1.setAttribute("y2", "10");
+      var l2 = document.createElementNS(ns, "line");
+      l2.setAttribute("x1", "3"); l2.setAttribute("y1", "21"); l2.setAttribute("x2", "10"); l2.setAttribute("y2", "14");
+      svg.appendChild(p1); svg.appendChild(p2); svg.appendChild(l1); svg.appendChild(l2);
+    } else {
+      var poly = document.createElementNS(ns, "polygon");
+      poly.setAttribute("points", "7,5 19,12 7,19");
+      svg.appendChild(poly);
+    }
+    return svg;
+  }
+
+  function createEl(tag, className, text) {
+    var el = document.createElement(tag);
+    if (className) el.className = className;
+    if (typeof text === "string") el.textContent = text;
+    return el;
+  }
+
+  function renderKitGallery() {
+    var grid = document.getElementById("kit-grid");
+    if (!grid) return;
+
+    var items = (cfg.media && Array.isArray(cfg.media.kitItems)) ? cfg.media.kitItems : [];
+    grid.textContent = "";
+
+    items.forEach(function (item) {
+      var card = createEl("article", "kit-card reveal");
+      var mediaWrap = createEl("div", "kit-card-media-wrap");
+      var btn = createEl("button", "kit-media-btn");
+      btn.type = "button";
+
+      var titleText = (item.title && item.title[state.lang]) || item.id;
+      var metaText = (item.meta && item.meta[state.lang]) || "";
+      btn.setAttribute("aria-label", titleText + " — open preview");
+
+      if (item.poster) {
+        var posterImg = document.createElement("img");
+        posterImg.src = item.poster;
+        posterImg.alt = titleText;
+        posterImg.loading = "lazy";
+        btn.appendChild(posterImg);
+      } else {
+        var cover = createEl("div", "kit-editorial-cover kit-cover-" + (item.posterVariant || "gold"));
+        cover.appendChild(createEl("span", "kit-cover-kicker", "4-in-1 BRAND KIT"));
+        cover.appendChild(createEl("span", "kit-cover-price", "₹599"));
+        cover.appendChild(createEl("span", "kit-cover-sub", "CAFE SHOWCASE"));
+        btn.appendChild(cover);
+      }
+
+      var badge = createEl("span", "badge badge-gold kit-badge-pos", "SAMPLE");
+      btn.appendChild(badge);
+
+      var scrim = createEl("div", "kit-scrim");
+      var ring = createEl("span", "play-ring");
+      ring.appendChild(createSvg(item.type === "image" ? "expand" : "play"));
+      scrim.appendChild(ring);
+      btn.appendChild(scrim);
+
+      btn.addEventListener("click", function () {
+        var activeSrc = item.src;
+        var activeTitle = (item.title && item.title[state.lang]) || item.id;
+        if (item.type === "video-lang") {
+          activeSrc = state.kit3Lang === "ta" ? item.srcTa : item.srcEn;
+          activeTitle = activeTitle + (state.kit3Lang === "ta" ? " (தமிழ்)" : " (EN)");
+        }
+        openLightbox({
+          type: item.type === "image" ? "image" : "video",
+          src: activeSrc,
+          poster: item.poster || "./assets/kit-1.jpg",
+          title: activeTitle,
+          caption: item.type === "image" ? I18N[state.lang].imageNote : I18N[state.lang].silentNote
+        });
+      });
+
+      mediaWrap.appendChild(btn);
+
+      if (item.type === "video-lang") {
+        var langBar = createEl("div", "kit-lang-bar");
+        langBar.setAttribute("role", "group");
+        langBar.setAttribute("aria-label", "Reel sample language");
+
+        ["en", "ta"].forEach(function (code) {
+          var chip = createEl("button", "kit-lang-chip", code === "en" ? "EN" : "தமிழ்");
+          chip.type = "button";
+          chip.setAttribute("aria-pressed", state.kit3Lang === code ? "true" : "false");
+          chip.addEventListener("click", function (e) {
+            e.stopPropagation();
+            state.kit3Lang = code;
+            var siblings = langBar.querySelectorAll(".kit-lang-chip");
+            siblings.forEach(function (s, idx) {
+              s.setAttribute("aria-pressed", (idx === 0 ? "en" : "ta") === code ? "true" : "false");
+            });
+          });
+          langBar.appendChild(chip);
+        });
+        mediaWrap.appendChild(langBar);
+      }
+
+      var meta = createEl("div", "kit-meta");
+      meta.appendChild(createEl("h3", "kit-title", titleText));
+      if (metaText) meta.appendChild(createEl("p", "kit-sub", metaText));
+
+      card.appendChild(mediaWrap);
+      card.appendChild(meta);
+      card.classList.add("is-visible");
+      grid.appendChild(card);
+    });
+  }
+
+  function openLightbox(opts) {
+    var box = document.getElementById("lightbox");
+    var stage = document.getElementById("lightbox-stage");
+    var titleEl = document.getElementById("lightbox-title");
+    var captionEl = document.getElementById("lightbox-caption");
+    var closeBtn = document.getElementById("lightbox-close");
+    if (!box || !stage) return;
+
+    state.lastFocused = document.activeElement;
+    stage.textContent = "";
+    titleEl.textContent = opts.title || "Sample";
+    captionEl.textContent = opts.caption || "";
+
+    if (opts.type === "video") {
+      var video = document.createElement("video");
+      video.src = opts.src;
+      video.poster = opts.poster || "";
+      video.controls = true;
+      video.muted = true;
+      video.loop = true;
+      video.playsInline = true;
+      video.setAttribute("playsinline", "");
+      video.setAttribute("muted", "");
+      stage.appendChild(video);
+      var playPromise = video.play();
+      if (playPromise && typeof playPromise.catch === "function") {
+        playPromise.catch(function () {});
+      }
+    } else {
+      var img = document.createElement("img");
+      img.src = opts.src;
+      img.alt = opts.title || "Sample";
+      stage.appendChild(img);
+    }
+
+    box.hidden = false;
+    document.body.classList.add("modal-open");
+    if (closeBtn) closeBtn.focus();
+  }
+
+  function closeLightbox() {
+    var box = document.getElementById("lightbox");
+    var stage = document.getElementById("lightbox-stage");
+    if (!box || box.hidden) return;
+
+    var vid = stage.querySelector("video");
+    if (vid) {
+      vid.pause();
+      vid.removeAttribute("src");
+      vid.load();
+    }
+    stage.textContent = "";
+    box.hidden = true;
+    document.body.classList.remove("modal-open");
+    if (state.lastFocused && typeof state.lastFocused.focus === "function") {
+      state.lastFocused.focus();
+    }
+  }
+
+  function setupLightbox() {
+    var closeBtn = document.getElementById("lightbox-close");
+    var backdrop = document.getElementById("lightbox-backdrop");
+    if (closeBtn) closeBtn.addEventListener("click", closeLightbox);
+    if (backdrop) backdrop.addEventListener("click", closeLightbox);
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") closeLightbox();
+    });
+  }
+
+  function setupHeroVideo() {
+    var video = document.getElementById("hero-video");
+    var posterImg = document.getElementById("hero-poster-img");
+    var btn = document.getElementById("hero-play-btn");
+    var icon = document.getElementById("hero-play-icon");
+    var label = document.getElementById("hero-play-label");
+    if (!video || !btn) return;
+
+    function syncButton() {
+      var playing = !video.paused && !video.hidden;
+      btn.setAttribute("aria-pressed", playing ? "true" : "false");
+      btn.setAttribute("aria-label", playing ? "Pause hero showcase video" : "Play hero showcase video");
+      icon.textContent = "";
+      icon.appendChild(createSvg(playing ? "pause" : "play"));
+      label.textContent = playing ? I18N[state.lang].pauseShowreel : I18N[state.lang].playShowreel;
+    }
+
+    btn.addEventListener("click", function () {
+      if (video.hidden) {
+        video.hidden = false;
+        posterImg.hidden = true;
+        var p = video.play();
+        if (p && typeof p.catch === "function") p.catch(function () {});
+      } else if (video.paused) {
+        var p2 = video.play();
+        if (p2 && typeof p2.catch === "function") p2.catch(function () {});
+      } else {
+        video.pause();
+      }
+      syncButton();
+    });
+
+    video.addEventListener("play", syncButton);
+    video.addEventListener("pause", syncButton);
+
+    // Lightweight lazy autoplay ONLY when desktop & user allows motion
+    var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var isLarge = window.matchMedia && window.matchMedia("(min-width: 960px)").matches;
+    if (!reduced && isLarge) {
+      window.setTimeout(function () {
+        video.hidden = false;
+        var p = video.play();
+        if (p && typeof p.then === "function") {
+          p.then(function () {
+            posterImg.hidden = true;
+            syncButton();
+          }).catch(function () {
+            video.hidden = true;
+            posterImg.hidden = false;
+          });
+        }
+      }, 900);
+    }
+  }
+
+  function setupInlineVideos() {
+    var btns = document.querySelectorAll("[data-inline-video]");
+    btns.forEach(function (btn) {
+      var vid = document.getElementById(btn.getAttribute("data-inline-video"));
+      if (!vid) return;
+
+      function sync() {
+        var playing = !vid.paused;
+        btn.classList.toggle("is-playing", playing);
+        btn.setAttribute("aria-pressed", playing ? "true" : "false");
+        btn.textContent = "";
+        var ring = createEl("span", "play-ring" + (vid.id === "fitness-video" ? " play-ring-fitness" : ""));
+        ring.appendChild(createSvg(playing ? "pause" : "play"));
+        btn.appendChild(ring);
+      }
+
+      btn.addEventListener("click", function () {
+        if (vid.paused) {
+          var p = vid.play();
+          if (p && typeof p.catch === "function") p.catch(function () {});
+        } else {
+          vid.pause();
+        }
+      });
+
+      vid.addEventListener("play", sync);
+      vid.addEventListener("pause", sync);
+    });
+  }
+
+  function setupFeatureFlags() {
+    var plotBtn = document.getElementById("plot-demo-btn");
+    if (plotBtn) {
+      if (cfg.SHOW_PLOT_DEMO === true) {
+        plotBtn.href = cfg.PLOT_DEMO_URL || "https://thaiyur-plots.netlify.app/";
+        plotBtn.hidden = false;
+      } else {
+        plotBtn.hidden = true;
+      }
+    }
+
+    var brochureWrap = document.getElementById("brochure-wrap");
+    var footerPdfWrap = document.getElementById("footer-pdf-wrap");
+    var pdfUrl = cfg.SERVICES_PDF_URL || "./assets/services.pdf";
+    var showPdf = cfg.SHOW_SERVICES_PDF === true;
+    if (brochureWrap) {
+      brochureWrap.hidden = !showPdf;
+      var link = document.getElementById("services-pdf-link");
+      if (link) link.href = pdfUrl;
+    }
+    if (footerPdfWrap) {
+      footerPdfWrap.hidden = !showPdf;
+      var fLink = document.getElementById("footer-pdf-link");
+      if (fLink) fLink.href = pdfUrl;
+    }
+  }
+
+  function setupStoreAndFooter() {
+    var gumroad = document.getElementById("gumroad-link");
+    var topmate = document.getElementById("topmate-link");
+    if (gumroad && cfg.store && cfg.store.gumroadUrl) gumroad.href = cfg.store.gumroadUrl;
+    if (topmate && cfg.store && cfg.store.topmateUrl) topmate.href = cfg.store.topmateUrl;
+
+    var phone = document.getElementById("footer-phone");
+    if (phone) {
+      phone.textContent = cfg.phoneDisplay || "+91 86100 80715";
+      phone.href = cfg.phoneHref || "tel:+918610080715";
+    }
+    var insta = document.getElementById("footer-insta");
+    if (insta) {
+      insta.textContent = cfg.instagramHandle || "@acni_realty";
+      insta.href = cfg.instagramUrl || "https://www.instagram.com/acni_realty/";
+    }
+    var email = document.getElementById("footer-email");
+    if (email) {
+      var addr = cfg.email || "ACNi.realestate@gmail.com";
+      email.textContent = addr;
+      email.href = "mailto:" + addr;
     }
   }
 
   function applyLanguage(lang) {
     state.lang = lang === "en" ? "en" : "ta";
+    state.kit3Lang = state.lang;
     document.documentElement.setAttribute("lang", state.lang);
     safeStorageSet(LANG_STORAGE_KEY, state.lang);
 
@@ -193,360 +569,26 @@
 
     var langBtns = document.querySelectorAll(".lang-btn");
     for (var j = 0; j < langBtns.length; j++) {
-      var isActive = langBtns[j].getAttribute("data-lang") === state.lang;
-      langBtns[j].setAttribute("aria-pressed", isActive ? "true" : "false");
+      langBtns[j].setAttribute("aria-pressed", langBtns[j].getAttribute("data-lang") === state.lang ? "true" : "false");
+    }
+
+    var heroBtn = document.getElementById("hero-play-btn");
+    var heroVid = document.getElementById("hero-video");
+    var heroLabel = document.getElementById("hero-play-label");
+    if (heroBtn && heroVid && heroLabel) {
+      var playing = !heroVid.paused && !heroVid.hidden;
+      heroLabel.textContent = playing ? dict.pauseShowreel : dict.playShowreel;
     }
 
     updatePreviewCaption();
-    updatePlaceholderCaptions();
+    renderKitGallery();
   }
 
   function updatePreviewCaption() {
     var captionEl = document.getElementById("preview-caption");
     if (!captionEl) return;
     var dict = I18N[state.lang];
-    captionEl.textContent =
-      state.preview === "mobile" ? dict.previewMobile : dict.previewDesktop;
-  }
-
-  function updatePlaceholderCaptions() {
-    var dict = I18N[state.lang];
-    var heroSub = document.querySelector("[data-placeholder='hero']");
-    if (heroSub) heroSub.textContent = dict.heroPlaceholderSub;
-
-    var realtySub = document.querySelector("[data-placeholder='realty']");
-    if (realtySub) realtySub.textContent = dict.realtyPlaceholderSub;
-
-    var kitSubs = document.querySelectorAll("[data-placeholder='kit']");
-    for (var i = 0; i < kitSubs.length; i++) {
-      kitSubs[i].textContent = dict.kitPlaceholderSub;
-    }
-
-    var tapBtns = document.querySelectorAll(".video-tap-btn");
-    for (var j = 0; j < tapBtns.length; j++) {
-      var playing = tapBtns[j].classList.contains("is-playing");
-      tapBtns[j].setAttribute(
-        "aria-label",
-        playing ? dict.pauseVideo : dict.playVideo
-      );
-    }
-  }
-
-  function createEl(tag, className, text) {
-    var el = document.createElement(tag);
-    if (className) el.className = className;
-    if (typeof text === "string") el.textContent = text;
-    return el;
-  }
-
-  function createPlaceholder(badgeText, titleText, subKey, defaultSub) {
-    var wrap = createEl("div", "placeholder");
-    var badge = createEl("span", "badge badge-gold", badgeText);
-    var title = createEl("span", "placeholder-title", titleText);
-    var sub = createEl("span", "placeholder-sub", defaultSub);
-    if (subKey) sub.setAttribute("data-placeholder", subKey);
-    wrap.appendChild(badge);
-    wrap.appendChild(title);
-    wrap.appendChild(sub);
-    return wrap;
-  }
-
-  function renderLogo() {
-    var slot = document.getElementById("brand-logo-slot");
-    if (!slot) return;
-    var logoSrc = cfg.media && cfg.media.logo ? String(cfg.media.logo).trim() : "";
-    if (!logoSrc) {
-      slot.textContent = cfg.brand || "ACNi";
-      return;
-    }
-
-    var img = document.createElement("img");
-    img.src = logoSrc;
-    img.alt = cfg.brand || "ACNi";
-    img.className = "brand-logo-img";
-    img.addEventListener("error", function () {
-      slot.textContent = cfg.brand || "ACNi";
-    });
-    slot.textContent = "";
-    slot.appendChild(img);
-  }
-
-  function renderHeroMedia() {
-    var container = document.getElementById("hero-visual");
-    if (!container) return;
-
-    var frame = createEl("div", "media-frame");
-    var videoSrc = cfg.media && cfg.media.heroVideo ? cfg.media.heroVideo.trim() : "";
-    var posterSrc = cfg.media && cfg.media.heroPoster ? cfg.media.heroPoster.trim() : "";
-
-    function showFallback() {
-      frame.textContent = "";
-      frame.appendChild(
-        createPlaceholder(
-          "HERO",
-          "ACNi Showreel",
-          "hero",
-          I18N[state.lang].heroPlaceholderSub
-        )
-      );
-    }
-
-    if (videoSrc) {
-      var video = document.createElement("video");
-      video.src = videoSrc;
-      video.muted = true;
-      video.loop = true;
-      video.autoplay = true;
-      video.playsInline = true;
-      video.setAttribute("muted", "");
-      video.setAttribute("loop", "");
-      video.setAttribute("playsinline", "");
-      if (posterSrc) video.poster = posterSrc;
-      video.addEventListener("error", showFallback);
-      frame.appendChild(video);
-    } else if (posterSrc) {
-      var img = document.createElement("img");
-      img.src = posterSrc;
-      img.alt = "ACNi showcase";
-      img.addEventListener("error", showFallback);
-      frame.appendChild(img);
-    } else {
-      showFallback();
-    }
-
-    container.textContent = "";
-    container.appendChild(frame);
-  }
-
-  function createPlaySvg() {
-    var ns = "http://www.w3.org/2000/svg";
-    var svg = document.createElementNS(ns, "svg");
-    svg.setAttribute("width", "20");
-    svg.setAttribute("height", "20");
-    svg.setAttribute("viewBox", "0 0 24 24");
-    svg.setAttribute("fill", "currentColor");
-    svg.setAttribute("aria-hidden", "true");
-    var poly = document.createElementNS(ns, "polygon");
-    poly.setAttribute("points", "6,4 20,12 6,20");
-    svg.appendChild(poly);
-    return svg;
-  }
-
-  function createPauseSvg() {
-    var ns = "http://www.w3.org/2000/svg";
-    var svg = document.createElementNS(ns, "svg");
-    svg.setAttribute("width", "20");
-    svg.setAttribute("height", "20");
-    svg.setAttribute("viewBox", "0 0 24 24");
-    svg.setAttribute("fill", "currentColor");
-    svg.setAttribute("aria-hidden", "true");
-    var r1 = document.createElementNS(ns, "rect");
-    r1.setAttribute("x", "6");
-    r1.setAttribute("y", "4");
-    r1.setAttribute("width", "4");
-    r1.setAttribute("height", "16");
-    var r2 = document.createElementNS(ns, "rect");
-    r2.setAttribute("x", "14");
-    r2.setAttribute("y", "4");
-    r2.setAttribute("width", "4");
-    r2.setAttribute("height", "16");
-    svg.appendChild(r1);
-    svg.appendChild(r2);
-    return svg;
-  }
-
-  function renderKitGallery() {
-    var grid = document.getElementById("kit-grid");
-    if (!grid) return;
-
-    var items = (cfg.media && Array.isArray(cfg.media.kitItems) && cfg.media.kitItems.length)
-      ? cfg.media.kitItems
-      : [
-          { id: "kit-1", type: "image", src: "", poster: "", label: "kit-1" },
-          { id: "kit-2", type: "video", src: "", poster: "", label: "kit-2" },
-          { id: "kit-3", type: "video", src: "", poster: "", label: "kit-3" }
-        ];
-
-    grid.textContent = "";
-
-    items.forEach(function (item) {
-      var card = createEl("article", "kit-card");
-      var frame = createEl("div", "media-frame media-frame-square");
-      var badge = createEl("span", "badge badge-neutral media-badge-corner", "SAMPLE");
-      var src = item.src ? String(item.src).trim() : "";
-      var poster = item.poster ? String(item.poster).trim() : "";
-      var label = item.label || item.id || "SAMPLE";
-      var isVideo = item.type === "video";
-
-      function showFallback() {
-        frame.textContent = "";
-        frame.appendChild(
-          createPlaceholder(
-            "SAMPLE",
-            label,
-            "kit",
-            I18N[state.lang].kitPlaceholderSub
-          )
-        );
-      }
-
-      if (!src) {
-        showFallback();
-      } else if (isVideo) {
-        var video = document.createElement("video");
-        video.src = src;
-        video.preload = "metadata";
-        video.playsInline = true;
-        video.loop = true;
-        video.setAttribute("playsinline", "");
-        if (poster) video.poster = poster;
-        video.addEventListener("error", showFallback);
-
-        var tapBtn = createEl("button", "video-tap-btn");
-        tapBtn.type = "button";
-        tapBtn.setAttribute("aria-label", I18N[state.lang].playVideo);
-
-        var circle = createEl("span", "play-circle");
-        circle.appendChild(createPlaySvg());
-        tapBtn.appendChild(circle);
-
-        tapBtn.addEventListener("click", function () {
-          if (video.paused) {
-            var playPromise = video.play();
-            if (playPromise && typeof playPromise.catch === "function") {
-              playPromise.catch(function () {});
-            }
-          } else {
-            video.pause();
-          }
-        });
-
-        video.addEventListener("play", function () {
-          tapBtn.classList.add("is-playing");
-          tapBtn.setAttribute("aria-label", I18N[state.lang].pauseVideo);
-          circle.textContent = "";
-          circle.appendChild(createPauseSvg());
-        });
-
-        video.addEventListener("pause", function () {
-          tapBtn.classList.remove("is-playing");
-          tapBtn.setAttribute("aria-label", I18N[state.lang].playVideo);
-          circle.textContent = "";
-          circle.appendChild(createPlaySvg());
-        });
-
-        frame.appendChild(badge);
-        frame.appendChild(video);
-        frame.appendChild(tapBtn);
-      } else {
-        var img = document.createElement("img");
-        img.src = src;
-        img.alt = label + " sample";
-        img.loading = "lazy";
-        img.addEventListener("error", showFallback);
-        frame.appendChild(badge);
-        frame.appendChild(img);
-      }
-
-      var meta = createEl("div", "kit-meta");
-      meta.appendChild(createEl("span", "kit-label", label));
-      meta.appendChild(createEl("span", "kit-kind", isVideo ? "Video" : "Image"));
-
-      card.appendChild(frame);
-      card.appendChild(meta);
-      grid.appendChild(card);
-    });
-  }
-
-  function renderRealtyMedia() {
-    var container = document.getElementById("realty-visual");
-    if (!container) return;
-
-    var frame = createEl("div", "media-frame");
-    var badge = createEl("span", "badge badge-neutral media-badge-corner", "PREVIEW");
-    var videoSrc = cfg.media && cfg.media.realtyVideo ? cfg.media.realtyVideo.trim() : "";
-    var imageSrc = cfg.media && cfg.media.realtyImage ? cfg.media.realtyImage.trim() : "";
-
-    function showFallback() {
-      frame.textContent = "";
-      frame.appendChild(
-        createPlaceholder(
-          "PREVIEW",
-          "ACNi Landmark Realty",
-          "realty",
-          I18N[state.lang].realtyPlaceholderSub
-        )
-      );
-    }
-
-    if (videoSrc) {
-      var video = document.createElement("video");
-      video.src = videoSrc;
-      video.muted = true;
-      video.loop = true;
-      video.autoplay = true;
-      video.playsInline = true;
-      video.setAttribute("muted", "");
-      video.setAttribute("loop", "");
-      video.setAttribute("playsinline", "");
-      if (imageSrc) video.poster = imageSrc;
-      video.addEventListener("error", showFallback);
-      frame.appendChild(badge);
-      frame.appendChild(video);
-    } else if (imageSrc) {
-      var img = document.createElement("img");
-      img.src = imageSrc;
-      img.alt = "ACNi Landmark Realty preview";
-      img.loading = "lazy";
-      img.addEventListener("error", showFallback);
-      frame.appendChild(badge);
-      frame.appendChild(img);
-    } else {
-      showFallback();
-    }
-
-    container.textContent = "";
-    container.appendChild(frame);
-  }
-
-  function setupPlotDemoFlag() {
-    var btn = document.getElementById("plot-demo-btn");
-    if (!btn) return;
-    if (cfg.SHOW_PLOT_DEMO === true) {
-      btn.href = cfg.PLOT_DEMO_URL || "https://thaiyur-plots.netlify.app/";
-      btn.hidden = false;
-    } else {
-      btn.hidden = true;
-    }
-  }
-
-  function setupFooterLinks() {
-    var phone = document.getElementById("footer-phone");
-    if (phone) {
-      phone.textContent = cfg.phoneDisplay || "+91 86100 80715";
-      phone.href = cfg.phoneHref || "tel:+918610080715";
-    }
-    var insta = document.getElementById("footer-insta");
-    if (insta) {
-      insta.textContent = cfg.instagramHandle || "@acni_realty";
-      insta.href = cfg.instagramUrl || "https://www.instagram.com/acni_realty/";
-    }
-    var email = document.getElementById("footer-email");
-    if (email) {
-      var addr = cfg.email || "ACNi.realestate@gmail.com";
-      email.textContent = addr;
-      email.href = "mailto:" + addr;
-    }
-  }
-
-  function setupLanguageButtons() {
-    var buttons = document.querySelectorAll(".lang-btn");
-    buttons.forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        var lang = btn.getAttribute("data-lang");
-        applyLanguage(lang);
-      });
-    });
+    captionEl.textContent = state.preview === "mobile" ? dict.previewMobile : dict.previewDesktop;
   }
 
   function setupMobileMenu() {
@@ -557,16 +599,17 @@
     function closeMenu() {
       toggle.setAttribute("aria-expanded", "false");
       menu.hidden = true;
+      document.body.classList.remove("menu-open");
     }
 
     toggle.addEventListener("click", function () {
       var isOpen = toggle.getAttribute("aria-expanded") === "true";
       toggle.setAttribute("aria-expanded", isOpen ? "false" : "true");
       menu.hidden = isOpen;
+      document.body.classList.toggle("menu-open", !isOpen);
     });
 
-    var links = menu.querySelectorAll("a");
-    links.forEach(function (link) {
+    menu.querySelectorAll("a").forEach(function (link) {
       link.addEventListener("click", closeMenu);
     });
 
@@ -601,22 +644,24 @@
     });
   }
 
+  function setupLanguageButtons() {
+    document.querySelectorAll(".lang-btn").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        applyLanguage(btn.getAttribute("data-lang"));
+      });
+    });
+  }
+
   function setupReveal() {
     var targets = document.querySelectorAll(".reveal");
     if (!targets.length) return;
-
-    var reduced = window.matchMedia &&
-      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
+    var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (reduced || !("IntersectionObserver" in window)) {
-      targets.forEach(function (el) {
-        el.classList.add("is-visible");
-      });
+      targets.forEach(function (el) { el.classList.add("is-visible"); });
       return;
     }
 
     document.documentElement.classList.add("reveal-ready");
-
     var observer = new IntersectionObserver(
       function (entries) {
         entries.forEach(function (entry) {
@@ -628,29 +673,22 @@
       },
       { threshold: 0.08, rootMargin: "0px 0px -24px 0px" }
     );
-
-    targets.forEach(function (el) {
-      observer.observe(el);
-    });
+    targets.forEach(function (el) { observer.observe(el); });
   }
 
   function init() {
     var savedLang = safeStorageGet(LANG_STORAGE_KEY);
-    if (savedLang === "en" || savedLang === "ta") {
-      state.lang = savedLang;
-    }
-
+    if (savedLang === "en" || savedLang === "ta") state.lang = savedLang;
     state.refCode = resolveReferralCode();
 
-    renderLogo();
-    renderHeroMedia();
-    renderKitGallery();
-    renderRealtyMedia();
-    setupPlotDemoFlag();
-    setupFooterLinks();
+    setupFeatureFlags();
+    setupStoreAndFooter();
     setupLanguageButtons();
     setupMobileMenu();
     setupPreviewToggle();
+    setupLightbox();
+    setupHeroVideo();
+    setupInlineVideos();
     applyLanguage(state.lang);
     updateWhatsAppLinks();
     setupReveal();

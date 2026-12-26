@@ -1,7 +1,7 @@
 /**
- * ACNi Flagship Website V1 — Editable Configuration
- * Update phone, links, offer copy, feature flags, and media filenames here.
- * All paths for media are relative to dist/ (place files in dist/assets/).
+ * ACNi Flagship Website V2 — Production Configuration
+ * All asset paths are repository-relative (./assets/...) so the site works on
+ * GitHub Pages (/acni-website/), Cloudflare Pages, and local file:// preview.
  */
 window.ACNI_CONFIG = {
   brand: "ACNi",
@@ -12,17 +12,25 @@ window.ACNI_CONFIG = {
   instagramUrl: "https://www.instagram.com/acni_realty/",
   email: "ACNi.realestate@gmail.com",
 
+  // External Digital Storefronts (no embedded checkout or copied pricing)
+  store: {
+    gumroadUrl: "https://acni.gumroad.com/",
+    topmateUrl: "https://topmate.io/acni/"
+  },
+
   defaultLang: "ta",
 
-  // Feature flags
-  SHOW_PLOT_DEMO: false,
+  // Feature flags (flip to true after founder approval)
+  SHOW_PLOT_DEMO: true,
   PLOT_DEMO_URL: "https://thaiyur-plots.netlify.app/",
+  SHOW_SERVICES_PDF: false,
+  SERVICES_PDF_URL: "./assets/services.pdf",
 
   // Referral persistence
   referralStorageKey: "acni_ref_code",
   referralDays: 30,
 
-  // Editable offer text used in Brand Kit section
+  // Editable offer text used in Brand Kit section (only ₹599 displayed)
   brandKitOffer: {
     ta: "3D Logo, Logo Animation, Services Poster, Promo Reel. New Year offer ₹599 — முதல் 10 பேருக்கு.",
     en: "3D logo, logo animation, services poster and promo reel. New Year offer ₹599, first 10 customers."
@@ -37,28 +45,60 @@ window.ACNI_CONFIG = {
     fitness: "Hi ACNi, I would like to know about ACNi Fitness."
   },
 
-  // Media assets — leave empty ("") until files are copied into dist/assets/
-  // Setting paths here only when the files exist prevents browser 404 console errors.
+  // Verified V2 media assets (all copied into dist/assets/)
   media: {
-    // Example: "assets/logo.png"
-    logo: "",
+    heroVideo: "./assets/hero.mp4",
+    heroPoster: "./assets/hero.jpg",
 
-    // Example: "assets/hero.mp4" and "assets/hero.jpg"
-    heroVideo: "",
-    heroPoster: "",
+    logos: {
+      motion: "./assets/logo-motion.png",
+      realty: "./assets/logo-realty.png",
+      realtyPortrait: "./assets/logo-realty-portrait.png",
+      realtyBadge: "./assets/logo-realty-badge.png",
+      fitness: "./assets/logo-fitness.png"
+    },
 
-    // Brand Kit gallery items: type can be "image" or "video"
-    // Examples:
-    //   { id: "kit-1", type: "image", src: "assets/kit-1.jpg", poster: "", label: "kit-1" }
-    //   { id: "kit-2", type: "video", src: "assets/kit-2.mp4", poster: "assets/kit-2.jpg", label: "kit-2" }
     kitItems: [
-      { id: "kit-1", type: "image", src: "", poster: "", label: "kit-1" },
-      { id: "kit-2", type: "video", src: "", poster: "", label: "kit-2" },
-      { id: "kit-3", type: "video", src: "", poster: "", label: "kit-3" }
+      {
+        id: "kit-1",
+        type: "image",
+        src: "./assets/kit-1.jpg",
+        poster: "./assets/kit-1.jpg",
+        title: { en: "3D Logo Still", ta: "3D Logo மாதிரி" },
+        meta: { en: "Salon emblem frame", ta: "Salon emblem காட்சி" }
+      },
+      {
+        id: "kit-2",
+        type: "video",
+        src: "./assets/kit-2.mp4",
+        poster: "./assets/kit-1.jpg",
+        title: { en: "Logo Animation Reveal", ta: "Logo Animation Reveal" },
+        meta: { en: "Silent motion sample", ta: "Silent motion மாதிரி" }
+      },
+      {
+        id: "kit-3",
+        type: "video-lang",
+        srcEn: "./assets/kit-3.mp4",
+        srcTa: "./assets/kit-3-ta.mp4",
+        poster: "./assets/kit-1.jpg",
+        title: { en: "18s Promo Reel Sample", ta: "18s Promo Reel மாதிரி" },
+        meta: { en: "EN / TA language versions", ta: "EN / தமிழ் பதிப்புகள்" }
+      },
+      {
+        id: "kit-cafe",
+        type: "video",
+        src: "./assets/kit-cafe.mp4",
+        poster: "",
+        posterVariant: "cafe",
+        title: { en: "Cafe 4-in-1 Showcase", ta: "Cafe 4-in-1 காட்சி" },
+        meta: { en: "₹599 Brand Kit sample", ta: "₹599 Brand Kit மாதிரி" }
+      }
     ],
 
-    // Example: "assets/realty.mp4" or "assets/realty.jpg"
-    realtyVideo: "",
-    realtyImage: ""
+    realtyVideo: "./assets/realty.mp4",
+    realtyPoster: "./assets/realty.jpg",
+
+    fitnessVideo: "./assets/fitness.mp4",
+    fitnessPoster: "./assets/fitness.jpg"
   }
 };
