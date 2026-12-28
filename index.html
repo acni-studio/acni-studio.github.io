@@ -9,6 +9,7 @@
   <link rel="icon" type="image/png" href="./assets/logo-realty-badge.png" />
   <link rel="apple-touch-icon" href="./assets/logo-realty-badge.png" />
   <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./themes.css" />
 </head>
 <body>
   <div class="shell">
@@ -22,6 +23,7 @@
 
         <nav class="nav" aria-label="Primary navigation">
           <a href="#home" data-view="home" data-i18n="navHome">முகப்பு</a>
+          <a href="#campaign" data-view="campaign" data-i18n="navCampaign">ரீல் முகாம்</a>
           <a href="#brand-kit" data-view="brand-kit">Brand Kit</a>
           <a href="#websites" data-view="websites">Websites</a>
           <a href="#realty" data-view="realty">Realty</a>
@@ -31,11 +33,37 @@
         </nav>
 
         <div class="actions">
+          <button type="button" class="theme-bar-trigger" id="theme-bar-trigger" aria-expanded="false" aria-controls="theme-preview-bar" data-i18n="navThemes">Themes</button>
           <div class="switch" role="group" aria-label="Language">
             <button type="button" data-language="en" aria-pressed="false">EN</button>
             <button type="button" data-language="ta" aria-pressed="true">தமிழ்</button>
           </div>
           <a class="btn gold contact" data-wa="general" href="https://wa.me/918610080715" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+      </div>
+
+      <!-- Non-destructive 3-Theme Preview Bar (hidden until clicked; original V2.2 remains default) -->
+      <div class="theme-preview-bar" id="theme-preview-bar" hidden>
+        <div class="theme-preview-inner">
+          <span class="theme-preview-label" data-i18n="themePreviewLabel">Visual Theme Preview (70% light · 20% dark · 10% accent):</span>
+          <div class="theme-chips" role="group" aria-label="Theme previews">
+            <button type="button" class="theme-chip" data-set-theme="original" aria-pressed="true">
+              <span class="swatch-dot" style="background:linear-gradient(135deg,#091713 55%,#d6a93d 55%);"></span>
+              <span>Original</span>
+            </button>
+            <button type="button" class="theme-chip" data-set-theme="theme-a" aria-pressed="false">
+              <span class="swatch-dot" style="background:linear-gradient(135deg,#f8f5ee 50%,#1c1b19 50%,#b8933a 82%);"></span>
+              <span>Theme A · Ivory &amp; Gold</span>
+            </button>
+            <button type="button" class="theme-chip" data-set-theme="theme-b" aria-pressed="false">
+              <span class="swatch-dot" style="background:linear-gradient(135deg,#f4f6fa 50%,#0f1e36 50%,#64748b 82%);"></span>
+              <span>Theme B · Pearl &amp; Midnight</span>
+            </button>
+            <button type="button" class="theme-chip" data-set-theme="theme-c" aria-pressed="false">
+              <span class="swatch-dot" style="background:linear-gradient(135deg,#faf7f7 50%,#3d1220 50%,#9d9699 82%);"></span>
+              <span>Theme C · Soft &amp; Burgundy</span>
+            </button>
+          </div>
         </div>
       </div>
     </header>
@@ -46,6 +74,10 @@
       <section id="home" class="page home" aria-labelledby="home-title">
         <div class="hero">
           <div class="hero-copy">
+            <a href="#campaign" class="campaign-launch-pill">
+              <span class="live-dot" aria-hidden="true"></span>
+              <span data-i18n="heroCampaignPill">Dec 28 Reel Campaign · Join Community →</span>
+            </a>
             <p class="eyebrow"><span class="brand-exact">ACNi</span> · CHENNAI</p>
             <h1 id="home-title" data-i18n-html="heroTitle">ஒரே அடையாளம்.<br>வளர நான்கு வழிகள்.</h1>
             <p class="hero-desc" data-i18n="heroDesc">Brand kit, website, digital realty showcase, மற்றும் உங்களுக்கான fitness வழிகாட்டுதல் — எல்லாம் ஒரே இடத்தில்.</p>
@@ -75,6 +107,8 @@
         <div class="service-heading">
           <h2 data-i18n="pillars">நான்கு துறைகள். தெளிவான தீர்வுகள்.</h2>
           <div class="secondary-links">
+            <a href="#studios" class="store-link" data-i18n="navStudios">Productions &amp; Venkat</a>
+            <span class="sep-dot" aria-hidden="true">·</span>
             <a href="#store" class="store-link" data-i18n="navStore">டிஜிட்டல் ஸ்டோர்</a>
             <span class="sep-dot" aria-hidden="true">·</span>
             <a href="#partners" class="store-link" data-i18n="navPartners">நம்பகமான கூட்டாளிகள்</a>
@@ -413,6 +447,143 @@
 
         <p class="notice" data-i18n="partnerDisclosure">கூட்டாளர் சேவைகள் அந்தந்த நிறுவனங்களால் வழங்கப்படுகின்றன. ACNi விசாரணைகளை ஒருங்கிணைக்கிறது; பரிந்துரைக் கட்டணம் பெறலாம்.</p>
       </section>
+
+      <!-- 8. TODAY'S REEL CAMPAIGN VIEW (#campaign) -->
+      <section id="campaign" class="page detail" hidden aria-labelledby="camp-title">
+        <a class="back" href="#home" data-i18n="back">‹ முகப்பு</a>
+        <div class="campaign-grid">
+          <div class="reel-player-card">
+            <div class="reel-frame">
+              <video id="camp-video" controls playsinline preload="metadata" aria-label="Featured vertical campaign reel"></video>
+              <span class="reel-badge" id="camp-reel-badge">FEATURED REEL</span>
+            </div>
+            <div class="reel-switcher" id="camp-reel-switcher" hidden></div>
+          </div>
+
+          <div class="campaign-content">
+            <div class="campaign-card">
+              <p class="eyebrow" id="camp-badge">DEC 28 · 4:30 – 6:30 PM IST</p>
+              <h1 class="campaign-title" id="camp-title">இன்றைய தமிழ் மார்க்கெட்டிங் ரீல் வெளியீடு</h1>
+              <p class="campaign-subtitle" id="camp-subtitle">எங்கள் சிறப்பு ரீலைப் பாருங்கள், உங்கள் நண்பர்களுடன் பகிருங்கள், வளரும் ACNi சமூகத்தில் இணையுங்கள்.</p>
+
+              <div class="inline-buttons">
+                <a class="btn gold" id="camp-cta-btn" href="https://wa.me/918610080715" target="_blank" rel="noopener noreferrer" data-i18n="joinCommunity">எங்கள் சமூகத்தில் சேருங்கள்</a>
+                <a class="btn ghost" href="#studios" data-i18n="navStudios">Productions &amp; Venkat</a>
+              </div>
+
+              <div style="border-top:1px solid var(--line);padding-top:10px;">
+                <strong id="camp-reel-title" style="display:block;font-size:15px;"></strong>
+                <p id="camp-reel-caption" class="muted" style="font-size:13.5px;margin-top:4px;"></p>
+              </div>
+            </div>
+
+            <!-- Social Sharing (Honest Platform-Supported Methods) -->
+            <div class="campaign-card">
+              <h2 style="font-size:16px;" data-i18n="shareHeading">பகிருங்கள் (Share)</h2>
+              <div class="share-row">
+                <button type="button" class="share-btn" id="share-native" hidden data-i18n="shareNative">Share</button>
+                <button type="button" class="share-btn" id="share-wa">WhatsApp</button>
+                <button type="button" class="share-btn" id="share-fb">Facebook</button>
+                <button type="button" class="share-btn" id="share-ig">Instagram</button>
+                <button type="button" class="share-btn" id="share-copy" data-i18n="shareCopy">Copy Link</button>
+              </div>
+              <p class="share-feedback" id="share-feedback" role="status"></p>
+            </div>
+
+            <!-- Verified Member Growth Tracker -->
+            <div class="campaign-card">
+              <div class="tracker-top">
+                <div>
+                  <h2 style="font-size:16px;" data-i18n="trackerHeading">சமூக வளர்ச்சி இலக்கு (Member Growth)</h2>
+                  <span class="muted" id="camp-member-label" style="font-size:12.5px;">தோராயமான சரிபார்க்கப்பட்ட உறுப்பினர்கள்</span>
+                </div>
+                <span class="member-count-big" id="camp-member-count">~25</span>
+              </div>
+              <div class="member-track" aria-label="Progress toward next milestone">
+                <div class="member-fill" id="camp-member-fill" style="width:25%;"></div>
+              </div>
+              <div class="milestone-row" id="camp-milestones"></div>
+              <p class="muted" id="camp-next-milestone" style="font-size:12.5px;"></p>
+            </div>
+
+            <!-- Website Analytics (explicitly distinct from verified community joins) -->
+            <div class="campaign-card">
+              <h2 style="font-size:16px;" data-i18n="analyticsHeading">Website Activity</h2>
+              <div class="analytics-grid">
+                <div class="metric-box"><span class="metric-num" id="camp-visits">0</span><span class="metric-lbl" data-i18n="lblVisits">Campaign Visits</span></div>
+                <div class="metric-box"><span class="metric-num" id="camp-plays">0</span><span class="metric-lbl" data-i18n="lblPlays">Reel Plays</span></div>
+                <div class="metric-box"><span class="metric-num" id="camp-ctas">0</span><span class="metric-lbl" data-i18n="lblCtas">CTA Clicks</span></div>
+              </div>
+              <p class="muted" style="font-size:12px;" data-i18n="analyticsNote">Website visits, reel plays மற்றும் CTA clicks ஆகியவை சரிபார்க்கப்பட்ட community joins-இல் இருந்து வேறுபட்டவை.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. STUDIOS & THEME PREVIEWS VIEW (#studios) -->
+      <section id="studios" class="page detail" hidden aria-labelledby="studios-title">
+        <a class="back" href="#home" data-i18n="back">‹ முகப்பு</a>
+        <div class="detail-head">
+          <div>
+            <p class="eyebrow"><span class="brand-exact">ACNi</span> · CREATIVE HOUSE</p>
+            <h1 id="studios-title" data-i18n="studiosTitle">ACNi Productions, Venkat &amp; Motion Studio</h1>
+            <p data-i18n="studiosLead">நிறுவனரின் வெளிப்படையான (transparent) லோகோக்கள் மற்றும் புகைப்படங்களை மாற்ற Admin மூலம் பதிவேற்றலாம்.</p>
+          </div>
+        </div>
+
+        <div class="studios-grid">
+          <article class="studio-card">
+            <div class="studio-media" id="studio-prod-media"></div>
+            <div class="studio-body">
+              <p class="eyebrow">PRODUCTION</p>
+              <h3>ACNi Productions</h3>
+              <p data-i18n="prodDesc">Cinematic brand storytelling, launch reels, and visual production campaigns.</p>
+            </div>
+          </article>
+
+          <article class="studio-card">
+            <div class="studio-media" id="studio-venkat-media"></div>
+            <div class="studio-body">
+              <p class="eyebrow">FOUNDER</p>
+              <h3>Venkat</h3>
+              <p id="studio-venkat-caption">Founder · ACNi</p>
+            </div>
+          </article>
+
+          <article class="studio-card">
+            <div class="studio-media">
+              <img src="./assets/logo-motion.png" alt="ACNi Motion Studio original artwork" loading="lazy" />
+            </div>
+            <div class="studio-body">
+              <p class="eyebrow">MOTION</p>
+              <h3>ACNi Motion Studio</h3>
+              <p data-i18n="brandShort">3D Logo, Logo Animation, Services Poster, Promo Reel.</p>
+              <a class="store-link" href="#brand-kit" data-i18n="samples">மாதிரிகளைப் பாருங்கள் →</a>
+            </div>
+          </article>
+        </div>
+
+        <div style="margin-top:6px;">
+          <h2 style="font-size:18px;margin-bottom:10px;" data-i18n="themeGridTitle">Interactive Theme Previews (No Permanent Change)</h2>
+          <div class="theme-showcase-grid">
+            <button type="button" class="theme-swatch-card" data-set-theme="theme-a" aria-pressed="false">
+              <div class="swatch-bar"><i style="background:#f8f5ee;"></i><i style="background:#1c1b19;"></i><i style="background:#b8933a;"></i></div>
+              <strong>Theme A</strong>
+              <span class="muted" style="font-size:12.5px;">Ivory White + Charcoal + Champagne Gold</span>
+            </button>
+            <button type="button" class="theme-swatch-card" data-set-theme="theme-b" aria-pressed="false">
+              <div class="swatch-bar"><i style="background:#f4f6fa;"></i><i style="background:#0f1e36;"></i><i style="background:#64748b;"></i></div>
+              <strong>Theme B</strong>
+              <span class="muted" style="font-size:12.5px;">Pearl White + Midnight Blue + Platinum Silver</span>
+            </button>
+            <button type="button" class="theme-swatch-card" data-set-theme="theme-c" aria-pressed="false">
+              <div class="swatch-bar"><i style="background:#faf7f7;"></i><i style="background:#3d1220;"></i><i style="background:#9d9699;"></i></div>
+              <strong>Theme C</strong>
+              <span class="muted" style="font-size:12.5px;">Soft White + Deep Burgundy + Platinum</span>
+            </button>
+          </div>
+        </div>
+      </section>
     </main>
 
     <!-- Persistent Compact Footer -->
@@ -457,5 +628,6 @@
 
   <script src="./config.js"></script>
   <script src="./app.js"></script>
+  <script src="./campaign.js"></script>
 </body>
 </html>

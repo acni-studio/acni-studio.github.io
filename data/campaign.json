@@ -1,0 +1,82 @@
+{
+  "defaultTheme": "original",
+  "campaign": {
+    "badge": {
+      "en": "DEC 28 · 4:30 – 6:30 PM IST",
+      "ta": "டிச 28 · மாலை 4:30 – 6:30 IST"
+    },
+    "bannerTitle": {
+      "en": "Today's Tamil Marketing Reel Launch",
+      "ta": "இன்றைய தமிழ் மார்க்கெட்டிங் ரீல் வெளியீடு"
+    },
+    "bannerSubtitle": {
+      "en": "Watch our featured vertical reel, share with your network, and join our growing ACNi community.",
+      "ta": "எங்கள் சிறப்பு ரீலைப் பாருங்கள், உங்கள் நண்பர்களுடன் பகிருங்கள், வளரும் ACNi சமூகத்தில் இணையுங்கள்."
+    },
+    "ctaLabel": {
+      "en": "Join Our Community",
+      "ta": "எங்கள் சமூகத்தில் சேருங்கள்"
+    },
+    "communityUrl": "https://wa.me/918610080715?text=Hi%20ACNi%2C%20I%20would%20like%20to%20join%20the%20ACNi%20community.",
+    "memberCount": 25,
+    "memberCountLabel": {
+      "en": "Approximate verified members",
+      "ta": "தோராயமான சரிபார்க்கப்பட்ட உறுப்பினர்கள்"
+    },
+    "milestones": [100, 200, 300, 500]
+  },
+  "studios": {
+    "productionsLogo": "",
+    "venkatPhoto": "",
+    "venkatCaption": {
+      "en": "Founder · ACNi — Add a founder-supplied transparent portrait via Admin.",
+      "ta": "நிறுவனர் · ACNi — Admin மூலம் உங்கள் புகைப்படத்தைச் சேர்க்கலாம்."
+    }
+  },
+  "reels": [
+    {
+      "id": "reel-launch-sample",
+      "title": {
+        "en": "ACNi Tamil Promo Reel (Sample Ready)",
+        "ta": "ACNi தமிழ் Promo ரீல் (வெளியீட்டுக்குத் தயார்)"
+      },
+      "caption": {
+        "en": "Current project sample reel loaded until today's final launch MP4 is uploaded in the Admin Reel Manager.",
+        "ta": "இன்றைய இறுதி வெளியீட்டு MP4-ஐ Admin Reel Manager-ல் பதிவேற்றும் வரை, தற்போதைய தமிழ் மாதிரி ரீல் காட்டப்படுகிறது."
+      },
+      "videoUrl": "./assets/kit-3-ta.mp4",
+      "thumbnailUrl": "./assets/kit-3.jpg",
+      "ctaText": {
+        "en": "Join Our Community",
+        "ta": "எங்கள் சமூகத்தில் சேருங்கள்"
+      },
+      "ctaUrl": "https://wa.me/918610080715?text=Hi%20ACNi%2C%20I%20would%20like%20to%20join%20the%20ACNi%20community.",
+      "status": "published",
+      "scheduledAt": "2026-12-28T16:30:00+05:30",
+      "order": 1,
+      "isPlaceholderSample": true
+    },
+    {
+      "id": "reel-cafe-sample",
+      "title": {
+        "en": "Cafe 4-in-1 Brand Showcase",
+        "ta": "Cafe 4-in-1 பிராண்ட் காட்சி"
+      },
+      "caption": {
+        "en": "Before & after brand presentation sample from ACNi Motion Studio.",
+        "ta": "ACNi Motion Studio-வின் before & after பிராண்ட் காட்சி மாதிரி."
+      },
+      "videoUrl": "./assets/kit-cafe.mp4",
+      "thumbnailUrl": "./assets/kit-cafe.jpg",
+      "ctaText": {
+        "en": "Ask About ₹599 Brand Kit",
+        "ta": "₹599 Brand Kit பற்றி கேளுங்கள்"
+      },
+      "ctaUrl": "https://wa.me/918610080715?text=Hi%20ACNi%2C%20I%20want%20the%20%E2%82%B9599%20Brand%20Kit.",
+      "status": "published",
+      "scheduledAt": "",
+      "order": 2,
+      "isPlaceholderSample": false
+    }
+  ]
+}
