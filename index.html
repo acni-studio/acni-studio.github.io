@@ -8,7 +8,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <link rel="manifest" href="./manifest.webmanifest" />
   <link rel="icon" href="./icon-192.png" />
-  <title>ACNi Action Desk V4.2 — Private Cloud Outreach PWA</title>
+  <title>ACNi Action Desk V4.3 — Private Cloud Outreach PWA</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.47.10/dist/umd/supabase.min.js"></script>
   <style>
@@ -87,7 +87,7 @@
           <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center font-extrabold text-slate-950 text-sm shrink-0">AC</div>
           <div class="min-w-0">
             <div class="flex items-center gap-1.5">
-              <h1 class="text-sm sm:text-base font-extrabold text-white truncate">ACNi Action Desk</h1>
+              <h1 class="text-sm sm:text-base font-extrabold text-white truncate">ACNi Action Desk <span class="text-[10px] font-bold text-emerald-300">V4.3</span></h1>
               <span id="dailyCapBadge" class="text-[10px] font-bold px-1.5 py-0.5 rounded-md bg-slate-800 text-emerald-300 border border-slate-700 shrink-0">0/30 Today</span>
             </div>
             <button id="syncStatusBtn" type="button" class="flex items-center gap-1.5 text-[11px] text-slate-400 hover:text-white transition">
@@ -978,16 +978,19 @@ function buildLandingPageMessage(lead) {
   ].join('\n');
 }
 
-const REAL_ESTATE_KEYWORDS = [
-  'real estate', 'property', 'builder', 'developer', 'promoter',
-  'plot', 'villa', 'flat', 'broker', 'realty', 'housing',
-  'construction', 'estate', 'realtor', '3bhk', '2bhk'
-];
+const REAL_ESTATE_REGEX = /\b(real estate|property|properties|builder|developer|promoter|plot|plots|villa|villas|flat|flats|broker|brokerage|realty|housing|construction|estate|realtor|3bhk|2bhk|re advisory|re agency|re marketer|re prospect|re promoter|dld broker|land acquisition)\b/i;
 
 function isRealEstateLead(lead) {
   if (!lead) return false;
   const hay = `${lead.buyer_type || ''} ${lead.company || ''} ${lead.requirement || ''} ${lead.notes || ''}`.toLowerCase();
-  return REAL_ESTATE_KEYWORDS.some(kw => hay.includes(kw));
+  // Guard: explicitly corrected non-real-estate leads (e.g., Dance Studio "NOT a realtor")
+  if (/\bnot a realtor\b|\bcorrected from\b.*\brealtor\b/i.test(hay)) return false;
+  return REAL_ESTATE_REGEX.test(hay);
+}
+
+function isThaiyurPlotLead(lead) {
+  if (!lead) return false;
+  return String(lead.id || '').startsWith('THAIYUR-') || /land investment opportunity/i.test(lead.outreach_message || '');
 }
 
 function buildBusinessWebsiteMessage(lead) {
@@ -1048,6 +1051,7 @@ function buildKitFallbackMessage(lead) {
 
 function getTemplateMeta(lead) {
   if (lead && lead.pipeline === 'landing') {
+    if (isThaiyurPlotLead(lead)) return { label: '📍 Thaiyur Plot', cls: 'bg-teal-500/15 text-teal-300 border-teal-500/40' };
     return isRealEstateLead(lead)
       ? { label: '🏡 RE Demo', cls: 'bg-amber-500/15 text-amber-300 border-amber-500/40' }
       : { label: '🌐 Business Web', cls: 'bg-sky-500/15 text-sky-300 border-sky-500/40' };
@@ -1062,13 +1066,15 @@ function getTemplateMeta(lead) {
 
 function getMessageForLead(lead) {
   if (!lead) return '';
+  const lang = state.langPref[lead.id] || lead.language || 'en';
   if (lead.pipeline === 'landing') {
+    if (isThaiyurPlotLead(lead) && (lead.outreach_message || '').trim()) return lead.outreach_message.trim();
     if (isRealEstateLead(lead)) return buildLandingPageMessage(lead);
+    if (lang === 'ta' && (lead.outreach_message_ta || '').trim()) return lead.outreach_message_ta.trim();
     const custom = (lead.outreach_message || '').trim();
-    if (custom && !/property listings/i.test(custom)) return custom;
+    if (custom && !/property listings|turn your property/i.test(custom)) return custom;
     return buildBusinessWebsiteMessage(lead);
   }
-  const lang = state.langPref[lead.id] || lead.language || 'en';
   if (lead.pipeline === 'kit') {
     if (lang === 'ta' && lead.outreach_message_ta && lead.outreach_message_ta.trim()) return lead.outreach_message_ta;
     if (lead.outreach_message && lead.outreach_message.trim()) return lead.outreach_message;
