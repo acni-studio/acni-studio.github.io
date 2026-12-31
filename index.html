@@ -1,40 +1,51 @@
 <!doctype html>
-<html lang="en" data-mode="light">
+<html lang="en" data-mode="dark">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>ACNi — Global Creative, Web &amp; Digital Studio</title>
-  <meta name="description" content="ACNi — Business Websites, Real Estate Promoter Landing Pages, 3D Logos, Cinematic Promo Videos &amp; Digital Marketing across India, Dubai, Singapore, Malaysia &amp; UK." />
+  <meta name="description" content="ACNi — Business Websites, Real Estate Promoter Landing Pages, 3D Logos, Cinematic Promo Videos, Digital Marketing &amp; Global Business Partner Program across India, Dubai, Singapore, Malaysia &amp; UK." />
   <meta name="theme-color" content="#070B14" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23070B14'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-weight='800' font-size='28'%3EA%3C/text%3E%3C/svg%3E" />
+  <script>
+    (function(){
+      try {
+        var m = localStorage.getItem("acni_mode");
+        document.documentElement.setAttribute("data-mode", m === "light" ? "light" : "dark");
+      } catch(e) {
+        document.documentElement.setAttribute("data-mode", "dark");
+      }
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=12" />
+  <link rel="stylesheet" href="./styles.css?v=13" />
 </head>
 <body>
-  <!-- Floating 2026 Pill Header (Zero green / zero yellow) -->
+  <!-- Floating Pill Header -->
   <header class="pill-header-wrap">
     <nav class="pill-header" aria-label="Primary navigation">
-      <a href="#top" class="brand-lockup" aria-label="ACNi Home">
+      <a href="#home" class="brand-lockup" data-nav="home" aria-label="ACNi Home">
         <span class="brand-dot" aria-hidden="true"></span>
         <span class="brand-text">ACNi</span>
       </a>
 
       <div class="nav-links" id="nav-links">
-        <a href="#services" data-i18n="navServices">Services</a>
-        <a href="#showcase" data-i18n="navWork">Showcase</a>
-        <a href="#productions" data-i18n="navProd">Productions</a>
-        <a href="#store" data-i18n="navStore">Store</a>
-        <a href="#partners" data-i18n="navPartners">Partners</a>
+        <a href="#services" data-nav="services" data-i18n="navServices">Services</a>
+        <a href="#showcase" data-nav="showcase" data-i18n="navWork">Showcase</a>
+        <a href="#productions" data-nav="productions" data-i18n="navProd">Productions</a>
+        <a href="#store" data-nav="store" data-i18n="navStore">Store</a>
+        <a href="#partners" data-nav="partners" data-i18n="navPartners">Partners</a>
+        <a href="#careers" data-nav="careers" data-i18n="navCareers">Careers</a>
       </div>
 
       <div class="header-right">
         <button type="button" class="pill-ctrl" id="lang-toggle" aria-label="Switch language">தமிழ்</button>
-        <button type="button" class="pill-ctrl mode-btn" id="mode-toggle" aria-label="Toggle Light or Dark mode" aria-pressed="false">
+        <button type="button" class="pill-ctrl mode-btn" id="mode-toggle" aria-label="Toggle Light or Dark mode" aria-pressed="true">
           <svg class="ico-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
           <svg class="ico-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-          <span id="mode-label">Dark</span>
+          <span id="mode-label">Light</span>
         </button>
         <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Menu">
           <span></span><span></span>
@@ -43,28 +54,36 @@
     </nav>
 
     <div class="mobile-drawer" id="mobile-drawer" hidden>
-      <a href="#services" data-i18n="navServices">Services</a>
-      <a href="#showcase" data-i18n="navWork">Showcase</a>
-      <a href="#productions" data-i18n="navProd">Productions</a>
-      <a href="#store" data-i18n="navStore">Digital Store</a>
-      <a href="#partners" data-i18n="navPartners">Trusted Partners</a>
+      <a href="#home" data-nav="home" data-i18n="navHome">Home</a>
+      <a href="#services" data-nav="services" data-i18n="navServices">Services</a>
+      <a href="#showcase" data-nav="showcase" data-i18n="navWork">Showcase</a>
+      <a href="#productions" data-nav="productions" data-i18n="navProd">Productions</a>
+      <a href="#store" data-nav="store" data-i18n="navStore">Digital Store</a>
+      <a href="#partners" data-nav="partners" data-i18n="navPartners">Trusted Partners</a>
+      <a href="#careers" data-nav="careers" data-i18n="navCareersFull">Careers &amp; Opportunities</a>
     </div>
+
+    <!-- Auto-Expiring 3-Day Happy New Year 2027 Pill (Auto-hides after Jan 3, 2027 23:59 IST) -->
+    <aside class="ny-badge" id="ny-badge" aria-label="Happy New Year 2027" hidden>
+      <span class="ny-spark" aria-hidden="true">✦</span>
+      <span class="ny-text"><strong>Happy New Year 2027</strong><span class="ny-sep" aria-hidden="true">·</span><small>Your Year to Achieve</small></span>
+      <button type="button" class="ny-close" id="ny-close" aria-label="Dismiss New Year greeting">×</button>
+    </aside>
   </header>
 
-  <main id="top">
-    <!-- 1. AGENCY-GRADE 2026 HERO (Extra Crisp on 9:16 Mobile Reel & Desktop!) -->
-    <section class="hero">
+  <main id="top" class="app-main">
+    <!-- 0. HOME VIEW (Compact hero + quick section jump strip) -->
+    <section class="hero view-panel is-active" id="home" data-view="home" aria-labelledby="hero-h1">
       <div class="hero-mist" aria-hidden="true"></div>
       <div class="wrap hero-grid">
         <div class="hero-copy">
           <p class="hero-eyebrow"><span class="brand-exact">ACNi</span> · BUILT FOR THE UNSEEN</p>
-          <h1 class="hero-title" data-i18n-html="heroTitle">
+          <h1 class="hero-title" id="hero-h1" data-i18n-html="heroTitle">
             <span class="t-ink">One brand.</span>
             <span class="t-spec">Global standard.</span>
           </h1>
           <p class="hero-sub" data-i18n="heroSub">Business websites, real estate promoter landing pages, 3D logos, cinematic promo videos and full-spectrum digital marketing.</p>
 
-          <!-- Exact Global Reach Order -->
           <p class="global-reach" aria-label="Global Reach">
             <span>India</span><i>·</i><span>Dubai</span><i>·</i><span>Singapore</span><i>·</i><span>Malaysia</span><i>·</i><span>UK</span>
           </p>
@@ -74,18 +93,52 @@
               <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.44 15.1L2 22l5.06-1.56A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.18 8.18 0 0 1-4.17-1.14l-.3-.18-3 .93.96-2.93-.2-.3A8.2 8.2 0 1 1 12.04 20.1Z"/></svg>
               <span data-i18n="heroWa">Book Consultation</span>
             </a>
-            <a class="btn-outline" href="#showcase" data-i18n="heroExplore">View Showcase ↓</a>
+            <a class="btn-outline" href="#showcase" data-nav="showcase" data-i18n="heroExplore">View Showcase →</a>
           </div>
         </div>
 
         <div class="hero-visual" aria-hidden="true">
-          <img src="./assets/obj-hollywood-studio.jpg" alt="ACNi 3D Cinematic Production Studio" />
+          <img src="./assets/obj-hollywood-studio.jpg" alt="ACNi 3D Cinematic Production Studio" fetchpriority="high" decoding="async" />
         </div>
+      </div>
+
+      <!-- Compact Section Switcher Strip (Zero endless scrolling) -->
+      <div class="wrap quick-strip" aria-label="Explore sections">
+        <a href="#services" data-nav="services" class="qs-tile">
+          <span class="qs-num">01</span>
+          <strong data-i18n="navServices">Services</strong>
+          <span data-i18n="qsSvc">Web, 3D &amp; Marketing</span>
+        </a>
+        <a href="#showcase" data-nav="showcase" class="qs-tile">
+          <span class="qs-num">02</span>
+          <strong data-i18n="navWork">Showcase</strong>
+          <span data-i18n="qsWork">3D Logos &amp; Reveals</span>
+        </a>
+        <a href="#productions" data-nav="productions" class="qs-tile qs-tile-prod">
+          <span class="qs-num">03</span>
+          <strong data-i18n="navProd">Productions</strong>
+          <span>நானும் நானும் · 2027</span>
+        </a>
+        <a href="#store" data-nav="store" class="qs-tile">
+          <span class="qs-num">04</span>
+          <strong data-i18n="navStore">Store</strong>
+          <span>Gumroad · Topmate</span>
+        </a>
+        <a href="#partners" data-nav="partners" class="qs-tile">
+          <span class="qs-num">05</span>
+          <strong data-i18n="navPartners">Partners</strong>
+          <span data-i18n="qsPart">Trusted Network</span>
+        </a>
+        <a href="#careers" data-nav="careers" class="qs-tile qs-tile-accent">
+          <span class="qs-num">06</span>
+          <strong data-i18n="navCareers">Careers</strong>
+          <span data-i18n="qsCar">40% Partner Program</span>
+        </a>
       </div>
     </section>
 
-    <!-- 2. CORE SERVICES (Exact 5 Services · Zero Public Prices) -->
-    <section class="services-band" id="services" aria-labelledby="svc-title">
+    <!-- 1. CORE SERVICES (Exact 5 Services · Zero Public Prices) -->
+    <section class="services-band view-panel" id="services" data-view="services" aria-labelledby="svc-title" hidden>
       <div class="wrap">
         <div class="section-bar">
           <div>
@@ -134,60 +187,88 @@
       </div>
     </section>
 
-    <!-- 3. FEATURED 2026 PORTFOLIO SHOWCASE -->
-    <section class="showcase-band" id="showcase" aria-labelledby="work-title">
+    <!-- 2. FEATURED PORTFOLIO SHOWCASE (Categories collapsed by default) -->
+    <section class="showcase-band view-panel" id="showcase" data-view="showcase" aria-labelledby="work-title" hidden>
       <div class="wrap">
         <div class="section-bar">
           <div>
             <p class="kicker kicker-light">SELECTED WORK</p>
             <h2 id="work-title" data-i18n="workTitle">3D Logos &amp; Promo Showcase.</h2>
           </div>
-          <span class="tap-hint tap-light" data-i18n="tapPlay">Tap any piece to preview</span>
+          <span class="tap-hint tap-light" data-i18n="tapCat">Tap a category to expand</span>
         </div>
 
-        <div class="work-grid">
-          <!-- 1. ACNi Fitness Logo & Reveal -->
-          <button type="button" class="work-tile" data-video="./assets/fitness.mp4" data-poster="./assets/fitness.jpg" data-caption="ACNi Fitness Protocol — 3D Logo Reveal">
-            <img src="./assets/fitness.jpg" alt="ACNi Fitness Protocol 3D logo" loading="lazy" />
-            <span class="w-badge">3D REVEAL</span>
-            <i class="w-play" aria-hidden="true">▶</i>
-            <div class="w-cap">
-              <strong>ACNi Fitness</strong>
-              <span>3D Brand Emblem · Reveal</span>
-            </div>
-          </button>
+        <div class="cat-stack">
+          <!-- Category 1: 3D Logo Reveals (collapsed by default) -->
+          <div class="cat-group">
+            <button type="button" class="cat-toggle" aria-expanded="false" aria-controls="cat-reveals">
+              <div class="cat-meta">
+                <span class="cat-badge">03</span>
+                <strong data-i18n="catReveals">3D Logo Reveals &amp; Promo Motion</strong>
+                <span class="cat-desc" data-i18n="catRevealsD">ACNi Fitness · ACNi Preview · Paavai Venkat</span>
+              </div>
+              <span class="cat-chev" aria-hidden="true">▾</span>
+            </button>
 
-          <!-- 2. ACNi Preview (Strictly anonymized — zero client name shown) -->
-          <button type="button" class="work-tile" data-video="./assets/acni-preview-reveal.mp4" data-poster="./assets/logo-preview-3.jpg" data-caption="ACNi Preview — 3D Logo Reveal">
-            <img src="./assets/logo-preview-3.jpg" alt="ACNi Preview 3D emblem showcase" loading="lazy" />
-            <span class="w-badge">3D REVEAL</span>
-            <i class="w-play" aria-hidden="true">▶</i>
-            <div class="w-cap">
-              <strong>ACNi Preview</strong>
-              <span>3D Logo Design · Reveal</span>
-            </div>
-          </button>
+            <div class="cat-body" id="cat-reveals" hidden>
+              <div class="work-grid work-grid-3">
+                <button type="button" class="work-tile" data-video="./assets/fitness.mp4" data-poster="./assets/fitness.jpg" data-caption="ACNi Fitness Protocol — 3D Logo Reveal">
+                  <img src="./assets/fitness.jpg" alt="ACNi Fitness Protocol 3D logo" loading="lazy" decoding="async" />
+                  <span class="w-badge">3D REVEAL</span>
+                  <i class="w-play" aria-hidden="true">▶</i>
+                  <div class="w-cap">
+                    <strong>ACNi Fitness</strong>
+                    <span>3D Brand Emblem · Reveal</span>
+                  </div>
+                </button>
 
-          <!-- 3. Paavai Venkat Construction (3D Logo & Reveal!) -->
-          <button type="button" class="work-tile" data-video="./assets/paavai-reveal.mp4" data-poster="./assets/paavai-logo.jpg" data-caption="Paavai Venkat Construction — 3D Logo Reveal">
-            <img src="./assets/paavai-logo.jpg" alt="Paavai Venkat Construction 3D logo" loading="lazy" />
-            <span class="w-badge">3D REVEAL</span>
-            <i class="w-play" aria-hidden="true">▶</i>
-            <div class="w-cap">
-              <strong>Paavai Venkat</strong>
-              <span>Construction · 3D Logo Reveal</span>
-            </div>
-          </button>
+                <button type="button" class="work-tile" data-video="./assets/acni-preview-reveal.mp4" data-poster="./assets/logo-preview-3.jpg" data-caption="ACNi Preview — 3D Logo Reveal">
+                  <img src="./assets/logo-preview-3.jpg" alt="ACNi Preview 3D emblem showcase" loading="lazy" decoding="async" />
+                  <span class="w-badge">3D REVEAL</span>
+                  <i class="w-play" aria-hidden="true">▶</i>
+                  <div class="w-cap">
+                    <strong>ACNi Preview</strong>
+                    <span>3D Logo Design · Reveal</span>
+                  </div>
+                </button>
 
-          <!-- 4. The First Shine (Logo Reference Only — NOT in 3D Reveal) -->
-          <button type="button" class="work-tile" data-image="./assets/logo-preview-2.png" data-caption="The First Shine — Logo Reference">
-            <img src="./assets/logo-preview-2.png" alt="The First Shine logo reference preview" loading="lazy" />
-            <span class="w-badge">LOGO REF</span>
-            <div class="w-cap">
-              <strong>The First Shine</strong>
-              <span>Logo Reference · Motion Studio</span>
+                <button type="button" class="work-tile" data-video="./assets/paavai-reveal.mp4" data-poster="./assets/paavai-logo.jpg" data-caption="Paavai Venkat Construction — 3D Logo Reveal">
+                  <img src="./assets/paavai-logo.jpg" alt="Paavai Venkat Construction 3D logo" loading="lazy" decoding="async" />
+                  <span class="w-badge">3D REVEAL</span>
+                  <i class="w-play" aria-hidden="true">▶</i>
+                  <div class="w-cap">
+                    <strong>Paavai Venkat</strong>
+                    <span>Construction · 3D Logo Reveal</span>
+                  </div>
+                </button>
+              </div>
             </div>
-          </button>
+          </div>
+
+          <!-- Category 2: Logo References (collapsed by default) -->
+          <div class="cat-group">
+            <button type="button" class="cat-toggle" aria-expanded="false" aria-controls="cat-refs">
+              <div class="cat-meta">
+                <span class="cat-badge">01</span>
+                <strong data-i18n="catRefs">Logo References &amp; Brand Marks</strong>
+                <span class="cat-desc" data-i18n="catRefsD">The First Shine</span>
+              </div>
+              <span class="cat-chev" aria-hidden="true">▾</span>
+            </button>
+
+            <div class="cat-body" id="cat-refs" hidden>
+              <div class="work-grid work-grid-single">
+                <button type="button" class="work-tile" data-image="./assets/logo-preview-2.png" data-caption="The First Shine — Logo Reference">
+                  <img src="./assets/logo-preview-2.png" alt="The First Shine logo reference preview" loading="lazy" decoding="async" />
+                  <span class="w-badge">LOGO REF</span>
+                  <div class="w-cap">
+                    <strong>The First Shine</strong>
+                    <span>Logo Reference · Motion Studio</span>
+                  </div>
+                </button>
+              </div>
+            </div>
+          </div>
         </div>
 
         <div class="work-cta-row">
@@ -207,19 +288,39 @@
       </div>
     </section>
 
-    <!-- 4. ACNi PRODUCTIONS (Creative House — NO Venkat) -->
-    <section class="prod-band" id="productions" aria-labelledby="prod-heading">
-      <img class="prod-bg" src="./assets/stage-productions.jpg" alt="" aria-hidden="true" loading="lazy" />
+    <!-- 3. ACNi PRODUCTIONS (Dedicated cinematic feature card — NO Digital Store content) -->
+    <section class="prod-band view-panel" id="productions" data-view="productions" aria-labelledby="prod-heading" hidden>
+      <img class="prod-bg" src="./assets/stage-productions.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async" />
       <div class="prod-shade" aria-hidden="true"></div>
-      <div class="wrap prod-inner">
-        <p class="kicker kicker-light">ACNi CREATIVE HOUSE</p>
-        <h2 id="prod-heading">ACNi Productions</h2>
-        <p class="prod-film" data-i18n-html="prodFilm">Upcoming Feature Film: <strong>"Naanum Naanum"</strong> — Theatrical release expected Summer 2027.</p>
+      <div class="wrap prod-wrap">
+        <article class="film-feature-card">
+          <div class="film-poster-wrap">
+            <picture>
+              <source srcset="./assets/naanum-naanum-poster.webp" type="image/webp" />
+              <img src="./assets/naanum-naanum-poster.jpg" alt="ACNi Productions — நானும் நானும் feature film still" loading="lazy" decoding="async" />
+            </picture>
+            <span class="film-chip" data-i18n="prodChip">FEATURE FILM</span>
+          </div>
+          <div class="film-copy">
+            <p class="kicker kicker-gold">ACNi CREATIVE HOUSE</p>
+            <h2 id="prod-heading">ACNi Productions</h2>
+            <p class="film-title-main" data-i18n="prodFilmTitle">Upcoming Feature Film — நானும் நானும்</p>
+            <p class="film-release" data-i18n="prodRelease">Theatrical Release Expected — Summer 2027</p>
+            <div class="film-meta-row">
+              <span>ACNi Productions</span>
+              <i>·</i>
+              <span>Tamil Feature Film</span>
+              <i>·</i>
+              <span>Summer 2027</span>
+            </div>
+            <p class="film-note" data-i18n="prodNote">An original theatrical production from ACNi Productions. Official teaser and release updates will be announced on our channels.</p>
+          </div>
+        </article>
       </div>
     </section>
 
-    <!-- 5. DIGITAL STORE (Gumroad & Topmate) -->
-    <section class="store-band" id="store" aria-labelledby="store-heading">
+    <!-- 4. DIGITAL STORE (Gumroad & Topmate preserved) -->
+    <section class="store-band view-panel" id="store" data-view="store" aria-labelledby="store-heading" hidden>
       <div class="wrap">
         <div class="section-bar">
           <div>
@@ -241,8 +342,8 @@
       </div>
     </section>
 
-    <!-- 6. TRUSTED PARTNER NETWORK -->
-    <section class="partners-band" id="partners" aria-labelledby="partners-heading">
+    <!-- 5. TRUSTED PARTNER NETWORK (Elite Space optimized + Sunny Hyderabad Biryani added) -->
+    <section class="partners-band view-panel" id="partners" data-view="partners" aria-labelledby="partners-heading" hidden>
       <div class="wrap">
         <div class="section-bar">
           <div>
@@ -250,9 +351,12 @@
             <h2 id="partners-heading">Trusted Partner Network</h2>
           </div>
         </div>
-        <div class="partners-pair partners-single">
+        <div class="partners-pair">
           <article class="p-tile">
-            <div class="p-logo-slot p-logo-elite"><span>elite Space Concepts</span></div>
+            <div class="p-logo-slot p-logo-elite">
+              <span class="elite-mark">eS</span>
+              <span class="elite-name">elite Space<br />Concepts</span>
+            </div>
             <div class="p-body">
               <p class="p-tag">Architecture · Builders · Interiors</p>
               <h3>elite Space Concepts</h3>
@@ -260,13 +364,112 @@
               <a class="btn-solid" data-wa="partnerElite" href="https://wa.me/918610080715" target="_blank" rel="noopener noreferrer" data-i18n="eliteCta">Request Quote / JV Enquiry</a>
             </div>
           </article>
+
+          <article class="p-tile">
+            <div class="p-logo-slot p-logo-sunny">
+              <picture>
+                <source srcset="./assets/sunny-biryani-logo.webp" type="image/webp" />
+                <img src="./assets/sunny-biryani-logo.jpg" alt="Sunny Hyderabad Biryani approved 3D logo" loading="lazy" decoding="async" />
+              </picture>
+            </div>
+            <div class="p-body">
+              <p class="p-tag">Food &amp; Catering · Bulk Orders</p>
+              <h3>Sunny Hyderabad Biryani</h3>
+              <p data-i18n="sunnyDesc">Undertaking Corporate Bulk Orders.</p>
+              <a class="btn-solid" data-wa="partnerSunny" href="https://wa.me/918610080715" target="_blank" rel="noopener noreferrer" data-i18n="sunnyCta">Corporate Bulk Order Enquiry</a>
+            </div>
+          </article>
         </div>
         <p class="micro-note" data-i18n="partnerDisclosure">Partner services are delivered by the respective businesses. ACNi coordinates enquiries and may receive a referral fee.</p>
       </div>
     </section>
+
+    <!-- 6. CAREERS & OPPORTUNITIES (Bilingual Partner Program · Public Welcome Letters Only) -->
+    <section class="careers-band view-panel" id="careers" data-view="careers" aria-labelledby="careers-heading" hidden>
+      <div class="wrap">
+        <div class="section-bar careers-bar">
+          <div>
+            <p class="kicker kicker-gold">GLOBAL BUSINESS PARTNER NETWORK</p>
+            <h2 id="careers-heading" data-career="heading">Careers &amp; Opportunities</h2>
+            <p class="section-sub" data-career="sub">TIME = MONEY · Make every second count.</p>
+          </div>
+          <div class="seg-group career-lang-switch" role="group" aria-label="Partner program language">
+            <button type="button" data-career-lang="en" aria-pressed="true">English</button>
+            <button type="button" data-career-lang="ta" aria-pressed="false">தமிழ்</button>
+          </div>
+        </div>
+
+        <!-- Highlight Strip -->
+        <div class="partner-hero-grid">
+          <div class="ph-metric ph-gold">
+            <span class="ph-big">40%</span>
+            <strong data-career="m1Title">Your Partner Commission</strong>
+            <span data-career="m1Desc">On every completed eligible service payment from clients you refer.</span>
+          </div>
+          <div class="ph-metric">
+            <span class="ph-big">24 Hours</span>
+            <strong data-career="m2Title">Fast Payout</strong>
+            <span data-career="m2Desc">Paid within 24 hours after work completion &amp; full client payment receipt.</span>
+          </div>
+          <div class="ph-metric">
+            <span class="ph-big">Zero</span>
+            <strong data-career="m3Title">Investment to Start</strong>
+            <span data-career="m3Desc">No joining fee. No technical experience needed — just your time &amp; interest.</span>
+          </div>
+        </div>
+
+        <!-- Compact Readable Program Details -->
+        <div class="career-cards-grid">
+          <article class="c-card">
+            <h3 data-career="whatTitle">What Do You Need to Do?</h3>
+            <ol class="c-steps">
+              <li>
+                <span class="c-step-num">1</span>
+                <div>
+                  <strong data-career="st1t">Understand Our Services</strong>
+                  <p data-career="st1d">Explore this website to see our core offerings: Business Websites, 3D Logos, Branding &amp; Cinematic Promo Videos.</p>
+                </div>
+              </li>
+              <li>
+                <span class="c-step-num">2</span>
+                <div>
+                  <strong data-career="st2t">Introduce Clients With Permission</strong>
+                  <p data-career="st2d">Whenever someone needs a website, logo, branding or promo video, introduce them to ACNi with their consent. We handle the rest.</p>
+                </div>
+              </li>
+            </ol>
+          </article>
+
+          <article class="c-card">
+            <h3 data-career="whyTitle">What You Gain &amp; Learn</h3>
+            <ul class="c-list">
+              <li data-career="b1">Start immediately with zero personal investment — only your mobile &amp; internet.</li>
+              <li data-career="b2">Practical guidance on free digital tools from Google, Meta &amp; official platforms.</li>
+              <li data-career="b3">Real clients. Real services. Real commission. When you grow, we grow together.</li>
+              <li data-career="b4">Open to students, homemakers, freelancers &amp; aspiring entrepreneurs.</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- CTAs & Optional Public PDF Downloads -->
+        <div class="career-actions-card">
+          <div class="career-cta-group">
+            <a class="btn-electric" data-wa="partnerJoin" href="https://wa.me/918610080715" target="_blank" rel="noopener noreferrer" data-career="ctaPrimary">Become an ACNi Partner</a>
+            <a class="btn-outline" href="https://chat.whatsapp.com/ITrc1iHgaN29SP01rXutIo?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener noreferrer" data-career="ctaGroup">Join Official WhatsApp Group ↗</a>
+          </div>
+          <div class="career-downloads">
+            <span class="dl-label" data-career="dlLabel">Optional Public Welcome Letters (PDF):</span>
+            <a class="dl-pill" href="./assets/docs/ACNi_Partner_Welcome_Letter_EN.pdf" target="_blank" rel="noopener noreferrer">↓ English PDF</a>
+            <a class="dl-pill" href="./assets/docs/ACNi_Partner_Welcome_Letter_TA.pdf" target="_blank" rel="noopener noreferrer">↓ தமிழ் PDF</a>
+          </div>
+        </div>
+
+        <p class="micro-note" data-career="restrictedNote">Note: Only the public Welcome Letters are listed here. Private quotation brochures, confidential commission guides, and formal partner agreements are restricted and shared privately after onboarding / via direct DM.</p>
+      </div>
+    </section>
   </main>
 
-  <!-- Minimal Midnight Footer (Zero green / zero yellow) -->
+  <!-- Minimal Midnight Footer -->
   <footer class="footer-2026">
     <div class="wrap f-grid">
       <div class="f-id">
@@ -283,7 +486,7 @@
         <a href="https://www.instagram.com/acni_realty/" target="_blank" rel="noopener noreferrer" class="f-ico-link">@acni_realty</a>
         <a href="https://www.facebook.com/999404049917376" target="_blank" rel="noopener noreferrer" class="f-ico-link">Facebook</a>
         <a href="https://www.youtube.com/channel/UC30-HNpQrh5-7d4p0JCo-Fg" target="_blank" rel="noopener noreferrer" class="f-ico-link">YouTube</a>
-        <a href="#top" class="f-top">Top ↑</a>
+        <a href="#home" data-nav="home" class="f-top">Home ↑</a>
       </div>
     </div>
   </footer>
@@ -323,7 +526,7 @@
     </div>
     <div class="dlg-body dlg-split">
       <button type="button" class="dlg-vid-1x1" data-video="./assets/realty.mp4" data-poster="./assets/realty.jpg" data-caption="Digital Plot Showcase Preview">
-        <img src="./assets/realty.jpg" alt="Aerial Plot Showcase" />
+        <img src="./assets/realty.jpg" alt="Aerial Plot Showcase" loading="lazy" decoding="async" />
         <i class="w-play" aria-hidden="true">▶</i>
       </button>
       <div class="dlg-info">
@@ -345,16 +548,16 @@
     <div class="dlg-body">
       <div class="dlg-samples-4">
         <button type="button" class="ds-tile" data-image="./assets/fitness.jpg" data-caption="ACNi Fitness Protocol — 3D Logo">
-          <img src="./assets/fitness.jpg" alt="ACNi Fitness" /><span>ACNi Fitness</span>
+          <img src="./assets/fitness.jpg" alt="ACNi Fitness" loading="lazy" decoding="async" /><span>ACNi Fitness</span>
         </button>
         <button type="button" class="ds-tile" data-image="./assets/logo-preview-3.jpg" data-caption="ACNi Preview — 3D Stage Emblem">
-          <img src="./assets/logo-preview-3.jpg" alt="ACNi Preview" /><span>ACNi Preview</span>
+          <img src="./assets/logo-preview-3.jpg" alt="ACNi Preview" loading="lazy" decoding="async" /><span>ACNi Preview</span>
         </button>
         <button type="button" class="ds-tile" data-image="./assets/paavai-logo.jpg" data-caption="Paavai Venkat Construction — 3D Logo">
-          <img src="./assets/paavai-logo.jpg" alt="Paavai Venkat Construction" /><span>Paavai Venkat</span>
+          <img src="./assets/paavai-logo.jpg" alt="Paavai Venkat Construction" loading="lazy" decoding="async" /><span>Paavai Venkat</span>
         </button>
         <button type="button" class="ds-tile" data-image="./assets/logo-preview-2.png" data-caption="The First Shine — Logo Reference">
-          <img src="./assets/logo-preview-2.png" alt="The First Shine logo reference" /><span>The First Shine</span>
+          <img src="./assets/logo-preview-2.png" alt="The First Shine logo reference" loading="lazy" decoding="async" /><span>The First Shine</span>
         </button>
       </div>
       <a class="btn-electric" data-wa="logos" href="https://wa.me/918610080715" target="_blank" rel="noopener noreferrer">Consult for a 3D Logo</a>
@@ -369,13 +572,13 @@
     <div class="dlg-body">
       <div class="dlg-samples-3">
         <button type="button" class="ds-tile" data-video="./assets/fitness.mp4" data-poster="./assets/fitness.jpg" data-caption="ACNi Fitness Protocol — 3D Reveal">
-          <img src="./assets/fitness.jpg" alt="ACNi Fitness Reveal" /><i class="w-play">▶</i><span>ACNi Fitness</span>
+          <img src="./assets/fitness.jpg" alt="ACNi Fitness Reveal" loading="lazy" decoding="async" /><i class="w-play">▶</i><span>ACNi Fitness</span>
         </button>
         <button type="button" class="ds-tile" data-video="./assets/acni-preview-reveal.mp4" data-poster="./assets/logo-preview-3.jpg" data-caption="ACNi Preview — 3D Logo Reveal">
-          <img src="./assets/logo-preview-3.jpg" alt="ACNi Preview Reveal" /><i class="w-play">▶</i><span>ACNi Preview</span>
+          <img src="./assets/logo-preview-3.jpg" alt="ACNi Preview Reveal" loading="lazy" decoding="async" /><i class="w-play">▶</i><span>ACNi Preview</span>
         </button>
         <button type="button" class="ds-tile" data-video="./assets/paavai-reveal.mp4" data-poster="./assets/paavai-logo.jpg" data-caption="Paavai Venkat Construction — 3D Logo Reveal">
-          <img src="./assets/paavai-logo.jpg" alt="Paavai Venkat Reveal" /><i class="w-play">▶</i><span>Paavai Venkat</span>
+          <img src="./assets/paavai-logo.jpg" alt="Paavai Venkat Reveal" loading="lazy" decoding="async" /><i class="w-play">▶</i><span>Paavai Venkat</span>
         </button>
       </div>
       <a class="btn-electric" data-wa="videos" href="https://wa.me/918610080715" target="_blank" rel="noopener noreferrer">Consult for a Promo Video</a>
@@ -391,6 +594,6 @@
     <div id="lb-media"></div>
   </dialog>
 
-  <script src="./app.js?v=10"></script>
+  <script src="./app.js?v=11"></script>
 </body>
 </html>
